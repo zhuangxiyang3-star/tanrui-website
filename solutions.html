@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>合规解决方案与 DDP 全链路 | 坦锐供应链（Tanrui SCM）</title>
+  <meta name="description" content="坦锐供应链（Tanrui SCM）三大核心合规能力、A/B/C 客群方案与跨太平洋 DDP 五步门到门清关架构。">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="solutions">
+  <div class="topbar" role="region" aria-label="2027 Foreign IOR Deadline Alert">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span class="topbar-badge" data-i18n="topbar.badge">2027.01.05 倒计时预警</span>
+        <span>
+          <span data-i18n="topbar.text">距美国海关（CBP）外国 IOR 新规生效仅剩</span>
+          <strong id="topbar-days" class="topbar-days tabular-nums">--</strong>
+          <span data-i18n="topbar.daysUnit">天</span>
+        </span>
+      </div>
+      <a href="tools.html#assessment" class="topbar-cta" data-i18n="topbar.cta">立即自测风险 →</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="Tanrui SCM Home">
+        <img src="assets/tanrui-logo.png" alt="Tanrui SCM Logo" class="brand-logo-img">
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-sub-tag">U.S. IOR &amp; DDP</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-item-link" data-i18n="nav.home">首页</a>
+
+        <div class="nav-dropdown">
+          <button type="button" class="nav-dropdown-trigger is-current" aria-expanded="false">
+            <span data-i18n="nav.solutions">解决方案</span>
+            <svg class="nav-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9" /></svg>
+          </button>
+          <div class="nav-dropdown-menu">
+            <a href="solutions.html#capabilities" class="dd-link">
+              <span class="dd-title" data-i18n="nav.dd.capabilities">核心合规能力</span>
+              <span class="dd-desc" data-i18n="nav.dd.capabilitiesDesc">美国进口 IOR 架构 · DDP 门到门 · CBP 风险防控</span>
+            </a>
+            <a href="solutions.html#lane-a" class="dd-link">
+              <span class="dd-title" data-i18n="nav.dd.laneA">A类 · 福建直发美国</span>
+              <span class="dd-desc" data-i18n="nav.dd.laneADesc">鞋服箱包、机电建材、家居工厂稳健出海</span>
+            </a>
+            <a href="solutions.html#lane-b" class="dd-link">
+              <span class="dd-title" data-i18n="nav.dd.laneB">B类 · 东南亚直发美国</span>
+              <span class="dd-desc" data-i18n="nav.dd.laneBDesc">越南 / 柬埔寨本土工厂原产地与清关预审</span>
+            </a>
+            <a href="solutions.html#lane-c" class="dd-link">
+              <span class="dd-title" data-i18n="nav.dd.laneC">C类 · 出海设厂实质性增值</span>
+              <span class="dd-desc" data-i18n="nav.dd.laneCDesc">合规海外制造与跨太平洋供应链闭环</span>
+            </a>
+            <a href="solutions.html#workflow" class="dd-link">
+              <span class="dd-title" data-i18n="nav.dd.workflow">DDP 五步全链路</span>
+              <span class="dd-desc" data-i18n="nav.dd.workflowDesc">从起运港预审到全美门到门可控交付</span>
+            </a>
+          </div>
+        </div>
+
+        <a href="schedules.html" class="nav-item-link" data-i18n="nav.schedules">船期查询</a>
+
+        <div class="nav-dropdown">
+          <button type="button" class="nav-dropdown-trigger" aria-expanded="false">
+            <span data-i18n="nav.tools">合规工具</span>
+            <svg class="nav-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9" /></svg>
+          </button>
+          <div class="nav-dropdown-menu">
+            <a href="tools.html#assessment" class="dd-link">
+              <span class="dd-title" data-i18n="nav.dd.assessment">2027 IOR 风险自测</span>
+              <span class="dd-desc" data-i18n="nav.dd.assessmentDesc">1 分钟 5 题生成美线合规评级与行动清单</span>
+            </a>
+            <a href="checklist.html" class="dd-link">
+              <span class="dd-title" data-i18n="nav.dd.checklist">2027 IOR 自查清单 (PDF)</span>
+              <span class="dd-desc" data-i18n="nav.dd.checklistDesc">15 项发运前核心核对要点，支持打印导出</span>
+            </a>
+            <a href="tools.html#principles" class="dd-link">
+              <span class="dd-title" data-i18n="nav.dd.principles">合规准则与底线</span>
+              <span class="dd-desc" data-i18n="nav.dd.principlesDesc">自有美国关务团队直管与阳光证据链标准</span>
+            </a>
+            <a href="tools.html#faq" class="dd-link">
+              <span class="dd-title" data-i18n="nav.dd.faq">常见问题 FAQ</span>
+              <span class="dd-desc" data-i18n="nav.dd.faqDesc">FOB 转 DDP、查验应对与新规准备周期</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="nav-dropdown">
+          <button type="button" class="nav-dropdown-trigger" aria-expanded="false">
+            <span data-i18n="nav.contact">联系我们</span>
+            <svg class="nav-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9" /></svg>
+          </button>
+          <div class="nav-dropdown-menu">
+            <a href="contact.html#booking" class="dd-link">
+              <span class="dd-title" data-i18n="nav.dd.booking">在线预约 10 分钟体检</span>
+              <span class="dd-desc" data-i18n="nav.dd.bookingDesc">提交公司与产品路径，快速获取定制测算</span>
+            </a>
+            <a href="contact.html#channels" class="dd-link">
+              <span class="dd-title" data-i18n="nav.dd.channels">公司座机、手机与邮箱</span>
+              <span class="dd-desc" data-i18n="nav.dd.channelsDesc">直连厦门总部与美线关务顾问团队</span>
+            </a>
+            <a href="https://wa.me/85244266895" target="_blank" rel="noopener noreferrer" class="dd-link">
+              <span class="dd-title" data-i18n="nav.dd.whatsapp">WhatsApp 直连</span>
+              <span class="dd-desc" data-i18n="nav.dd.whatsappDesc">+852 44266895 · 美线及东南亚即时沟通</span>
+            </a>
+          </div>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="lang-toggle-btn" class="lang-toggle" aria-label="Switch Language" data-i18n="nav.langBtn">EN</button>
+        <a href="contact.html#booking" class="btn btn-primary btn-sm" data-i18n="nav.consult">预约体检</a>
+        <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer">
+      <div class="mobile-group">
+        <div class="mobile-group-links"><a href="index.html" data-i18n="nav.home">首页</a><a href="schedules.html" data-i18n="nav.schedules">船期查询</a></div>
+      </div>
+      <div class="mobile-group">
+        <div class="mobile-group-title" data-i18n="nav.solutions">解决方案</div>
+        <div class="mobile-group-links">
+          <a href="solutions.html#capabilities" data-i18n="nav.dd.capabilities">核心合规能力</a>
+          <a href="solutions.html#lane-a" data-i18n="nav.dd.laneA">A类 · 福建直发美国</a>
+          <a href="solutions.html#lane-b" data-i18n="nav.dd.laneB">B类 · 东南亚直发美国</a>
+          <a href="solutions.html#lane-c" data-i18n="nav.dd.laneC">C类 · 出海设厂实质性增值</a>
+          <a href="solutions.html#workflow" data-i18n="nav.dd.workflow">DDP 五步全链路</a>
+        </div>
+      </div>
+      <div class="mobile-group">
+        <div class="mobile-group-title" data-i18n="nav.tools">合规工具</div>
+        <div class="mobile-group-links">
+          <a href="tools.html#assessment" data-i18n="nav.dd.assessment">2027 IOR 风险自测</a>
+          <a href="checklist.html" data-i18n="nav.dd.checklist">2027 IOR 自查清单 (PDF)</a>
+          <a href="tools.html#principles" data-i18n="nav.dd.principles">合规准则与底线</a>
+          <a href="tools.html#faq" data-i18n="nav.dd.faq">常见问题 FAQ</a>
+        </div>
+      </div>
+      <div class="mobile-group" style="border-bottom: none; margin-bottom: 12px;">
+        <div class="mobile-group-title" data-i18n="nav.contact">联系我们</div>
+        <div class="mobile-group-links">
+          <a href="contact.html#booking" data-i18n="nav.dd.booking">在线预约 10 分钟体检</a>
+          <a href="contact.html#channels" data-i18n="nav.dd.channels">公司座机、手机与邮箱</a>
+          <a href="https://wa.me/85244266895" target="_blank" rel="noopener noreferrer" data-i18n="nav.dd.whatsapp">WhatsApp 直连</a>
+        </div>
+      </div>
+      <a href="contact.html#booking" class="btn btn-primary" style="width: 100%;" data-i18n="nav.consult">预约体检</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <div class="banner-back-row">
+          <a href="index.html" class="btn btn-outline btn-sm" data-i18n="common.backHomeShort">← 返回主界面</a>
+        </div>
+        <div class="kicker" data-i18n="banner.solutionsKicker">SOLUTIONS &amp; DDP WORKFLOW</div>
+        <h1 data-i18n="banner.solutionsTitle">美国进口 IOR 合规架构与 DDP 门到门解决方案</h1>
+        <p data-i18n="banner.solutionsDesc">依托自有美国关务团队，服务中国福建及越南、柬埔寨出海制造企业，构建经得起 CBP 核查的美线合规闭环。</p>
+      </div>
+    </section>
+
+    <!-- 三大核心能力 -->
+    <section id="capabilities" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="kicker" data-i18n="services.kicker">CORE CAPABILITIES</div>
+          <h2 class="section-title" data-i18n="services.title">三大核心合规交付能力</h2>
+          <p class="section-subtitle" data-i18n="services.subtitle"></p>
+        </div>
+
+        <div class="cards-3">
+          <article class="capability-card">
+            <div class="cap-tag" data-i18n="services.s1Tag">01 / IOR ARCHITECTURE</div>
+            <h3 class="cap-title" data-i18n="services.s1Title">美国进口 IOR 合规架构搭建</h3>
+            <p class="cap-desc" data-i18n="services.s1Desc"></p>
+            <ul class="cap-list">
+              <li><span class="cap-bullet">→</span><span data-i18n="services.s1Item1"></span></li>
+              <li><span class="cap-bullet">→</span><span data-i18n="services.s1Item2"></span></li>
+              <li><span class="cap-bullet">→</span><span data-i18n="services.s1Item3"></span></li>
+            </ul>
+          </article>
+
+          <article class="capability-card">
+            <div class="cap-tag" data-i18n="services.s2Tag">02 / DDP DOOR-TO-DOOR</div>
+            <h3 class="cap-title" data-i18n="services.s2Title">DDP 门到门合规清关全链路</h3>
+            <p class="cap-desc" data-i18n="services.s2Desc"></p>
+            <ul class="cap-list">
+              <li><span class="cap-bullet">→</span><span data-i18n="services.s2Item1"></span></li>
+              <li><span class="cap-bullet">→</span><span data-i18n="services.s2Item2"></span></li>
+              <li><span class="cap-bullet">→</span><span data-i18n="services.s2Item3"></span></li>
+            </ul>
+          </article>
+
+          <article class="capability-card">
+            <div class="cap-tag" data-i18n="services.s3Tag">03 / CBP RISK CONTROL</div>
+            <h3 class="cap-title" data-i18n="services.s3Title">CBP 查验风险防控与发运前预审</h3>
+            <p class="cap-desc" data-i18n="services.s3Desc"></p>
+            <ul class="cap-list">
+              <li><span class="cap-bullet">→</span><span data-i18n="services.s3Item1"></span></li>
+              <li><span class="cap-bullet">→</span><span data-i18n="services.s3Item2"></span></li>
+              <li><span class="cap-bullet">→</span><span data-i18n="services.s3Item3"></span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 三大客群方案 (A/B/C) -->
+    <section id="lane-a" class="section section-slate">
+      <span id="lane-b"></span>
+      <span id="lane-c"></span>
+      <div class="container">
+        <div class="section-header">
+          <div class="kicker" data-i18n="segments.kicker">TAILORED SOLUTIONS</div>
+          <h2 class="section-title" data-i18n="segments.title">按三大出口路径定制的合规方案</h2>
+          <p class="section-subtitle" data-i18n="segments.subtitle"></p>
+        </div>
+
+        <div class="segment-tabs" role="tablist" aria-label="Target Customer Segments">
+          <button type="button" class="segment-tab is-active" role="tab" aria-selected="true" data-segment="a" data-i18n="segments.tabA">A类 · 福建出美制造</button>
+          <button type="button" class="segment-tab" role="tab" aria-selected="false" data-segment="b" data-i18n="segments.tabB">B类 · 东南亚直发美国</button>
+          <button type="button" class="segment-tab" role="tab" aria-selected="false" data-segment="c" data-i18n="segments.tabC">C类 · 出海设厂实质性增值</button>
+        </div>
+
+        <div class="segment-panel" role="tabpanel">
+          <div class="segment-top">
+            <div class="segment-intro">
+              <span id="seg-badge" class="segment-badge" data-i18n="segments.a.badge"></span>
+              <h3 id="seg-title" class="segment-title" data-i18n="segments.a.title"></h3>
+              <p id="seg-industries" class="segment-industries" data-i18n="segments.a.industries"></p>
+              <div style="margin-top: 16px;">
+                <a href="contact.html#booking" id="seg-consult-btn" class="btn btn-navy btn-sm" data-i18n="segments.cta">预约本路径 10 分钟风险体检 →</a>
+              </div>
+            </div>
+            <div class="segment-visual">
+              <img src="assets/corridor-operations.png" alt="Tanrui SCM Export Compliance & Container Loading Operations">
+            </div>
+          </div>
+
+          <div class="segment-columns">
+            <div class="segment-col">
+              <h4 data-i18n="segments.painTitle">高频清关与运营痛点</h4>
+              <ul>
+                <li id="seg-p1" data-i18n="segments.a.p1"></li>
+                <li id="seg-p2" data-i18n="segments.a.p2"></li>
+                <li id="seg-p3" data-i18n="segments.a.p3"></li>
+              </ul>
+            </div>
+            <div class="segment-col">
+              <h4 data-i18n="segments.solutionTitle">坦锐供应链合规方案</h4>
+              <ul>
+                <li id="seg-s1" data-i18n="segments.a.s1"></li>
+                <li id="seg-s2" data-i18n="segments.a.s2"></li>
+                <li id="seg-s3" data-i18n="segments.a.s3"></li>
+              </ul>
+            </div>
+            <div class="segment-col">
+              <h4 data-i18n="segments.deliverableTitle">核心交付与风控抓手</h4>
+              <ul>
+                <li id="seg-d1" data-i18n="segments.a.d1"></li>
+                <li id="seg-d2" data-i18n="segments.a.d2"></li>
+                <li id="seg-d3" data-i18n="segments.a.d3"></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 跨太平洋 DDP 五步全链路架构 -->
+    <section id="workflow" class="section">
+      <div class="container">
+        <div class="section-header centered">
+          <div class="kicker" data-i18n="corridor.kicker">END-TO-END COMPLIANCE CORRIDOR</div>
+          <h2 class="section-title" data-i18n="corridor.title">跨太平洋 DDP 合规全链路架构</h2>
+          <p class="section-subtitle" data-i18n="corridor.subtitle"></p>
+        </div>
+
+        <div class="corridor-svg-card">
+          <svg class="corridor-diagram" viewBox="0 0 1160 260" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Trans-Pacific DDP Compliance Corridor Diagram">
+            <path d="M260 72 C310 72, 320 130, 365 130" stroke="#1B3A5F" stroke-width="2.5" stroke-dasharray="6 5" />
+            <path d="M260 188 C310 188, 320 130, 365 130" stroke="#1B3A5F" stroke-width="2.5" stroke-dasharray="6 5" />
+            <line x1="620" y1="130" x2="655" y2="130" stroke="#E8551B" stroke-width="3" />
+            <line x1="895" y1="130" x2="935" y2="130" stroke="#0E7C66" stroke-width="3" />
+
+            <rect x="15" y="34" width="245" height="76" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+            <circle cx="36" cy="72" r="7" fill="#E8551B" />
+            <text x="52" y="68" fill="#0B1D33" font-size="12" font-weight="700" data-i18n="corridor.svgOriginFujian">中国制造带（厦/泉/榕/莆）</text>
+            <text x="52" y="88" fill="#64748B" font-size="11">ORIGIN · LANE A</text>
+
+            <rect x="15" y="150" width="245" height="76" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+            <circle cx="36" cy="188" r="7" fill="#0E7C66" />
+            <text x="52" y="184" fill="#0B1D33" font-size="12" font-weight="700" data-i18n="corridor.svgOriginSea">东南亚基地（越南 / 柬埔寨）</text>
+            <text x="52" y="204" fill="#64748B" font-size="11">ORIGIN · LANES B &amp; C</text>
+
+            <rect x="365" y="76" width="255" height="108" rx="12" fill="#0B1D33" />
+            <rect x="381" y="92" width="132" height="22" rx="11" fill="#E8551B" />
+            <text x="391" y="107" fill="#FFFFFF" font-size="10.5" font-weight="800">U.S. CUSTOMS GATE</text>
+            <text x="381" y="138" fill="#FFFFFF" font-size="12" font-weight="700" data-i18n="corridor.svgPreAudit">自有美国关务团队 · 离港前预审</text>
+            <text x="381" y="160" fill="#CBD5E1" font-size="11">CI / PL / HTS / BOM / Origin</text>
+
+            <rect x="655" y="76" width="240" height="108" rx="12" fill="#122945" stroke="#E8551B" stroke-width="1.5" />
+            <text x="673" y="108" fill="#FFAB85" font-size="11" font-weight="700">2027 IOR &amp; CBP ENTRY</text>
+            <text x="673" y="133" fill="#FFFFFF" font-size="12" font-weight="700" data-i18n="corridor.svgIorNode">2027 合规 IOR &amp; Bond 申报</text>
+            <text x="673" y="157" fill="#CBD5E1" font-size="11" data-i18n="corridor.svgUsPorts">美西 LA/LB · 美东 NY/Savannah</text>
+
+            <rect x="935" y="76" width="210" height="108" rx="12" fill="#0E7C66" />
+            <text x="953" y="110" fill="#D1FAE5" font-size="11" font-weight="700">DDP FULFILLMENT</text>
+            <text x="953" y="135" fill="#FFFFFF" font-size="12" font-weight="700" data-i18n="corridor.svgLastMile">全美门到门 DDP 交付</text>
+            <text x="953" y="158" fill="#ECFDF5" font-size="11">FBA / 3PL / Retail DC</text>
+          </svg>
+        </div>
+
+        <div class="process-grid" role="tablist" aria-label="DDP 5-Step Workflow">
+          <button type="button" class="process-step-btn is-active" data-step="1">
+            <span class="step-num" data-i18n="corridor.step1Num">STEP 01</span>
+            <span class="step-title" data-i18n="corridor.step1Title"></span>
+          </button>
+          <button type="button" class="process-step-btn" data-step="2">
+            <span class="step-num" data-i18n="corridor.step2Num">STEP 02</span>
+            <span class="step-title" data-i18n="corridor.step2Title"></span>
+          </button>
+          <button type="button" class="process-step-btn" data-step="3">
+            <span class="step-num" data-i18n="corridor.step3Num">STEP 03</span>
+            <span class="step-title" data-i18n="corridor.step3Title"></span>
+          </button>
+          <button type="button" class="process-step-btn" data-step="4">
+            <span class="step-num" data-i18n="corridor.step4Num">STEP 04</span>
+            <span class="step-title" data-i18n="corridor.step4Title"></span>
+          </button>
+          <button type="button" class="process-step-btn" data-step="5">
+            <span class="step-num" data-i18n="corridor.step5Num">STEP 05</span>
+            <span class="step-title" data-i18n="corridor.step5Title"></span>
+          </button>
+        </div>
+
+        <div class="process-detail-box" aria-live="polite">
+          <div>
+            <div id="proc-detail-num" class="process-detail-kicker" data-i18n="corridor.step1Num">STEP 01</div>
+            <h3 id="proc-detail-title" class="process-detail-title" data-i18n="corridor.step1Title"></h3>
+            <p id="proc-detail-text" class="process-detail-text" data-i18n="corridor.step1Detail"></p>
+          </div>
+          <a href="contact.html#booking" class="btn btn-primary btn-sm" style="flex-shrink: 0;" data-i18n="nav.consult">预约体检</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div class="footer-logo-wrap"><img src="assets/tanrui-logo.png" alt="Tanrui SCM"></div>
+          <p class="footer-brand-desc" data-i18n="footer.desc"></p>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.navTitle">方案与合规工具</h4>
+          <ul class="footer-links-2col">
+            <li><a href="solutions.html#capabilities" data-i18n="nav.dd.capabilities">核心合规能力</a></li>
+            <li><a href="schedules.html" data-i18n="nav.schedules">船期查询</a></li>
+            <li><a href="tools.html#assessment" data-i18n="nav.dd.assessment">2027 IOR 风险自测</a></li>
+            <li><a href="solutions.html#lane-a" data-i18n="segments.tabA">A类 · 福建出美制造</a></li>
+            <li><a href="checklist.html" data-i18n="nav.dd.checklist">2027 IOR 自查清单 (PDF)</a></li>
+            <li><a href="solutions.html#workflow" data-i18n="nav.dd.workflow">DDP 五步全链路</a></li>
+            <li><a href="tools.html#faq" data-i18n="nav.dd.faq">常见问题 FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.col3">官方联络</h4>
+          <ul class="footer-contact-grid">
+            <li class="footer-contact-item"><a id="cfg-site-link" href="https://www.tanruiscm.com">www.tanruiscm.com</a></li>
+            <li class="footer-contact-item"><a id="footer-whatsapp-link" href="https://wa.me/85244266895" target="_blank" rel="noopener noreferrer">WhatsApp: +852 44266895</a></li>
+            <li class="footer-contact-item">Tel: <span id="cfg-landline">+86 592 5668928</span></li>
+            <li class="footer-contact-item"><a id="footer-main-email" href="mailto:anna@tanruiscm.com">anna@tanruiscm.com</a></li>
+            <li class="footer-contact-item">Mob: <span id="cfg-phone">+86 13806063623</span></li>
+            <li class="footer-contact-item"><a id="footer-sales-email" href="mailto:sale@tanruiscm.com">sale@tanruiscm.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footer.copyright"></span>
+        <span data-i18n="footer.disclaimer"></span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="index.html" class="back-home-float no-print" aria-label="Back to Home">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M3 10.5L12 3l9 7.5" />
+      <path d="M5 9.5V20a1 1 0 0 0 1 1h4.5v-5.5h3V21H18a1 1 0 0 0 1-1V9.5" />
+    </svg>
+    <span data-i18n="common.backHome">返回主界面</span>
+  </a>
+
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
