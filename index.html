@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>坦锐供应链（Tanrui SCM）| 自有美国关务团队 · 美国 IOR 合规架构与 DDP 门到门清关</title>
+  <meta name="description" content="坦锐供应链（Tanrui SCM）依托自有美国关务团队，服务中国→东南亚、中国→美国、东南亚→美国三大航向，提供 2027年1月5日外国 IOR 合规架构与 DDP 门到门清关服务。">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="home">
+  <!-- 顶部 2027.01.05 外国 IOR 新规预警条 -->
+  <div class="topbar" role="region" aria-label="2027 Foreign IOR Deadline Alert">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span class="topbar-badge" data-i18n="topbar.badge">2027.01.05 倒计时预警</span>
+        <span>
+          <span data-i18n="topbar.text">距美国海关（CBP）外国 IOR 新规生效仅剩</span>
+          <strong id="topbar-days" class="topbar-days tabular-nums">--</strong>
+          <span data-i18n="topbar.daysUnit">天</span>
+        </span>
+      </div>
+      <a href="tools.html#assessment" class="topbar-cta" data-i18n="topbar.cta">立即自测风险 →</a>
+    </div>
+  </div>
+
+  <!-- 吸顶清爽导航栏（含真实 LOGO 与下拉菜单） -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="Tanrui SCM Home">
+        <img src="assets/tanrui-logo.png" alt="Tanrui SCM Logo" class="brand-logo-img">
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-sub-tag">U.S. IOR &amp; DDP</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-item-link is-current" data-i18n="nav.home">首页</a>
+
+        <div class="nav-dropdown">
+          <button type="button" class="nav-dropdown-trigger" aria-expanded="false">
+            <span data-i18n="nav.solutions">解决方案</span>
+            <svg class="nav-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9" /></svg>
+          </button>
+          <div class="nav-dropdown-menu">
+            <a href="solutions.html#capabilities" class="dd-link">
+              <span class="dd-title" data-i18n="nav.dd.capabilities">核心合规能力</span>
+              <span class="dd-desc" data-i18n="nav.dd.capabilitiesDesc">美国进口 IOR 架构 · DDP 门到门 · CBP 风险防控</span>
+            </a>
+            <a href="solutions.html#lane-a" class="dd-link">
+              <span class="dd-title" data-i18n="nav.dd.laneA">A类 · 福建直发美国</span>
+              <span class="dd-desc" data-i18n="nav.dd.laneADesc">鞋服箱包、机电建材、家居工厂稳健出海</span>
+            </a>
+            <a href="solutions.html#lane-b" class="dd-link">
+              <span class="dd-title" data-i18n="nav.dd.laneB">B类 · 东南亚直发美国</span>
+              <span class="dd-desc" data-i18n="nav.dd.laneBDesc">越南 / 柬埔寨本土工厂原产地与清关预审</span>
+            </a>
+            <a href="solutions.html#lane-c" class="dd-link">
+              <span class="dd-title" data-i18n="nav.dd.laneC">C类 · 出海设厂实质性增值</span>
+              <span class="dd-desc" data-i18n="nav.dd.laneCDesc">合规海外制造与跨太平洋供应链闭环</span>
+            </a>
+            <a href="solutions.html#workflow" class="dd-link">
+              <span class="dd-title" data-i18n="nav.dd.workflow">DDP 五步全链路</span>
+              <span class="dd-desc" data-i18n="nav.dd.workflowDesc">从起运港预审到全美门到门可控交付</span>
+            </a>
+          </div>
+        </div>
+
+        <a href="schedules.html" class="nav-item-link" data-i18n="nav.schedules">船期查询</a>
+
+        <div class="nav-dropdown">
+          <button type="button" class="nav-dropdown-trigger" aria-expanded="false">
+            <span data-i18n="nav.tools">合规工具</span>
+            <svg class="nav-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9" /></svg>
+          </button>
+          <div class="nav-dropdown-menu">
+            <a href="tools.html#assessment" class="dd-link">
+              <span class="dd-title" data-i18n="nav.dd.assessment">2027 IOR 风险自测</span>
+              <span class="dd-desc" data-i18n="nav.dd.assessmentDesc">1 分钟 5 题生成美线合规评级与行动清单</span>
+            </a>
+            <a href="checklist.html" class="dd-link">
+              <span class="dd-title" data-i18n="nav.dd.checklist">2027 IOR 自查清单 (PDF)</span>
+              <span class="dd-desc" data-i18n="nav.dd.checklistDesc">15 项发运前核心核对要点，支持打印导出</span>
+            </a>
+            <a href="tools.html#principles" class="dd-link">
+              <span class="dd-title" data-i18n="nav.dd.principles">合规准则与底线</span>
+              <span class="dd-desc" data-i18n="nav.dd.principlesDesc">自有美国关务团队直管与阳光证据链标准</span>
+            </a>
+            <a href="tools.html#faq" class="dd-link">
+              <span class="dd-title" data-i18n="nav.dd.faq">常见问题 FAQ</span>
+              <span class="dd-desc" data-i18n="nav.dd.faqDesc">FOB 转 DDP、查验应对与新规准备周期</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="nav-dropdown">
+          <button type="button" class="nav-dropdown-trigger" aria-expanded="false">
+            <span data-i18n="nav.contact">联系我们</span>
+            <svg class="nav-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9" /></svg>
+          </button>
+          <div class="nav-dropdown-menu">
+            <a href="contact.html#booking" class="dd-link">
+              <span class="dd-title" data-i18n="nav.dd.booking">在线预约 10 分钟体检</span>
+              <span class="dd-desc" data-i18n="nav.dd.bookingDesc">提交公司与产品路径，快速获取定制测算</span>
+            </a>
+            <a href="contact.html#channels" class="dd-link">
+              <span class="dd-title" data-i18n="nav.dd.channels">公司座机、手机与邮箱</span>
+              <span class="dd-desc" data-i18n="nav.dd.channelsDesc">直连厦门总部与美线关务顾问团队</span>
+            </a>
+            <a href="https://wa.me/85244266895" target="_blank" rel="noopener noreferrer" class="dd-link">
+              <span class="dd-title" data-i18n="nav.dd.whatsapp">WhatsApp 直连</span>
+              <span class="dd-desc" data-i18n="nav.dd.whatsappDesc">+852 44266895 · 美线及东南亚即时沟通</span>
+            </a>
+          </div>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="lang-toggle-btn" class="lang-toggle" aria-label="Switch Language" data-i18n="nav.langBtn">EN</button>
+        <a href="contact.html#booking" class="btn btn-primary btn-sm" data-i18n="nav.consult">预约体检</a>
+        <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- 移动端折叠抽屉菜单 -->
+    <div id="mobile-drawer" class="mobile-drawer">
+      <div class="mobile-group">
+        <div class="mobile-group-links">
+          <a href="index.html" data-i18n="nav.home">首页</a>
+          <a href="schedules.html" data-i18n="nav.schedules">船期查询</a>
+        </div>
+      </div>
+      <div class="mobile-group">
+        <div class="mobile-group-title" data-i18n="nav.solutions">解决方案</div>
+        <div class="mobile-group-links">
+          <a href="solutions.html#capabilities" data-i18n="nav.dd.capabilities">核心合规能力</a>
+          <a href="solutions.html#lane-a" data-i18n="nav.dd.laneA">A类 · 福建直发美国</a>
+          <a href="solutions.html#lane-b" data-i18n="nav.dd.laneB">B类 · 东南亚直发美国</a>
+          <a href="solutions.html#lane-c" data-i18n="nav.dd.laneC">C类 · 出海设厂实质性增值</a>
+          <a href="solutions.html#workflow" data-i18n="nav.dd.workflow">DDP 五步全链路</a>
+        </div>
+      </div>
+      <div class="mobile-group">
+        <div class="mobile-group-title" data-i18n="nav.tools">合规工具</div>
+        <div class="mobile-group-links">
+          <a href="tools.html#assessment" data-i18n="nav.dd.assessment">2027 IOR 风险自测</a>
+          <a href="checklist.html" data-i18n="nav.dd.checklist">2027 IOR 自查清单 (PDF)</a>
+          <a href="tools.html#principles" data-i18n="nav.dd.principles">合规准则与底线</a>
+          <a href="tools.html#faq" data-i18n="nav.dd.faq">常见问题 FAQ</a>
+        </div>
+      </div>
+      <div class="mobile-group" style="border-bottom: none; margin-bottom: 12px;">
+        <div class="mobile-group-title" data-i18n="nav.contact">联系我们</div>
+        <div class="mobile-group-links">
+          <a href="contact.html#booking" data-i18n="nav.dd.booking">在线预约 10 分钟体检</a>
+          <a href="contact.html#channels" data-i18n="nav.dd.channels">公司座机、手机与邮箱</a>
+          <a href="https://wa.me/85244266895" target="_blank" rel="noopener noreferrer" data-i18n="nav.dd.whatsapp">WhatsApp 直连</a>
+        </div>
+      </div>
+      <a href="contact.html#booking" class="btn btn-primary" style="width: 100%;" data-i18n="nav.consult">预约体检</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 清爽首页主视觉：精简标题/倒计时 + 无遮挡全球航线地图 -->
+    <section class="hero-clean">
+      <div class="container">
+        <div class="hero-top-row">
+          <div>
+            <div class="hero-eyebrow" data-i18n="hero.eyebrow">自有美国关务团队 · 专注美线 IOR &amp; DDP 合规交付</div>
+            <h1 class="hero-title-clean" data-i18n-html="hero.title">连接中国与东南亚制造<br>合规直达美国市场</h1>
+            <p class="hero-subtitle-clean" data-i18n="hero.subtitle">
+              依托自有美国关务团队，坦锐供应链（Tanrui SCM）围绕 2027 年 1 月 5 日外国 IOR 新规，为出口企业提供美国进口 IOR 合规架构与 DDP（Delivered Duty Paid）门到门全链路清关交付。
+            </p>
+            <div class="hero-cta-row">
+              <a href="solutions.html" class="btn btn-primary" data-i18n="hero.ctaPrimary">探索三大航线方案</a>
+              <a href="tools.html#assessment" class="btn btn-outline" data-i18n="hero.ctaSecondary">1 分钟 IOR 风险自测</a>
+            </div>
+          </div>
+
+          <aside class="hero-clock-card" aria-label="2027 Foreign IOR Countdown">
+            <span class="hud-corner hud-tl" aria-hidden="true"></span>
+            <span class="hud-corner hud-tr" aria-hidden="true"></span>
+            <span class="hud-corner hud-bl" aria-hidden="true"></span>
+            <span class="hud-corner hud-br" aria-hidden="true"></span>
+
+            <div class="clock-hud-top">
+              <div class="clock-panel-tag">
+                <span class="hud-live-dot" aria-hidden="true"></span>
+                <span data-i18n="hero.panelTag">U.S. CBP COMPLIANCE CLOCK · EST (UTC-5)</span>
+              </div>
+              <span class="clock-sync-pill" data-i18n="hero.panelStatus">LIVE SYNC</span>
+            </div>
+
+            <h2 class="clock-panel-title" data-i18n="hero.panelTitle">2027 年 1 月 5 日外国 IOR 新规生效倒计时</h2>
+            <p class="clock-panel-desc" data-i18n="hero.panelDesc">
+              外国进口商主体、Customs Bond 架构及授权申报路径需在新规窗口期内完成合规切换，避免目的港扣货与滞箱延误。
+            </p>
+
+            <div id="countdown-grid" class="countdown-grid tabular-nums">
+              <div class="countdown-cell">
+                <span id="cd-days" class="countdown-num">--</span>
+                <span class="countdown-label" data-i18n="hero.timerDays">天</span>
+              </div>
+              <div class="countdown-cell">
+                <span id="cd-hours" class="countdown-num">--</span>
+                <span class="countdown-label" data-i18n="hero.timerHours">时</span>
+              </div>
+              <div class="countdown-cell">
+                <span id="cd-mins" class="countdown-num">--</span>
+                <span class="countdown-label" data-i18n="hero.timerMins">分</span>
+              </div>
+              <div class="countdown-cell">
+                <span id="cd-secs" class="countdown-num">--</span>
+                <span class="countdown-label" data-i18n="hero.timerSecs">秒</span>
+              </div>
+            </div>
+
+            <div id="expired-notice" class="expired-notice" data-i18n="hero.expiredNotice"></div>
+
+            <div class="clock-progress-wrap">
+              <div class="clock-progress-meta">
+                <span data-i18n="hero.windowLabel">合规切换窗口进度</span>
+                <span id="cd-progress-pct" class="clock-progress-pct tabular-nums">--%</span>
+              </div>
+              <div class="clock-progress-track">
+                <div id="cd-progress-fill" class="clock-progress-fill"></div>
+              </div>
+            </div>
+
+            <ul class="hero-clock-list">
+              <li><span class="check-dot">✓</span><span data-i18n="hero.panelBullet1">自有美国关务团队发运前单证与 HTS 要素预审</span></li>
+              <li><span class="check-dot">✓</span><span data-i18n="hero.panelBullet2">适配中国直发、东南亚出美及出海设厂三大航向</span></li>
+              <li><span class="check-dot">✓</span><span data-i18n="hero.panelBullet3">DDP 全链路关税透明核算与尾程门到门可控交付</span></li>
+            </ul>
+          </aside>
+        </div>
+
+        <!-- 太平洋视角 3D 卫星地形图与科研遥测航线控制台 -->
+        <div class="hero-map-frame">
+          <span class="hud-corner hud-tl" aria-hidden="true"></span>
+          <span class="hud-corner hud-tr" aria-hidden="true"></span>
+          <span class="hud-corner hud-bl" aria-hidden="true"></span>
+          <span class="hud-corner hud-br" aria-hidden="true"></span>
+
+          <div class="hero-map-hud-top">
+            <div class="hero-map-badge">
+              <span class="hud-live-dot" aria-hidden="true"></span>
+              <span data-i18n="map.badge">TELEMETRY LIVE · 跨太平洋 3D 航线合规监控</span>
+            </div>
+            <div class="hero-map-hud-right" data-i18n="map.hudRight">CBP IOR GATE · 2027.01.05 WINDOW</div>
+          </div>
+
+          <div class="hero-map-hud-bottom" data-i18n="map.hudScale">
+            PROJECTION: PACIFIC MERCATOR · 100°E – 70°W · REAL-TIME DDP CORRIDOR
+          </div>
+
+          <svg class="hero-map-svg" viewBox="0 45 1600 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Tanrui SCM 3D Pacific Satellite Corridor Map: China to Southeast Asia, China to USA, Southeast Asia to USA">
+            <defs>
+              <linearGradient id="grad-cn-sea" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#2DD4BF" />
+                <stop offset="100%" stop-color="#0D9488" />
+              </linearGradient>
+              <linearGradient id="grad-cn-us" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#FF6B2C" />
+                <stop offset="50%" stop-color="#FFA463" />
+                <stop offset="100%" stop-color="#FF6B2C" />
+              </linearGradient>
+              <linearGradient id="grad-sea-us" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#F59E0B" />
+                <stop offset="50%" stop-color="#FDE047" />
+                <stop offset="100%" stop-color="#F59E0B" />
+              </linearGradient>
+
+              <filter id="arc-glow" x="-20%" y="-20%" width="140%" height="140%">
+                <feGaussianBlur stdDeviation="4.5" result="blur" />
+                <feMerge>
+                  <feMergeNode in="blur" />
+                  <feMergeNode in="SourceGraphic" />
+                </feMerge>
+              </filter>
+
+              <filter id="shadow-blur" x="-20%" y="-20%" width="140%" height="140%">
+                <feGaussianBlur stdDeviation="5" />
+              </filter>
+
+              <filter id="tag-shadow" x="-15%" y="-15%" width="130%" height="140%">
+                <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#020B17" flood-opacity="0.55" />
+              </filter>
+
+              <marker id="arrow-teal" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#2DD4BF" />
+              </marker>
+              <marker id="arrow-orange" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#FF7B42" />
+              </marker>
+              <marker id="arrow-amber" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#FBBF24" />
+              </marker>
+            </defs>
+
+            <!-- 3D 卫星地形与海洋水深底图 -->
+            <image href="assets/world-map-3d-relief.png" x="0" y="0" width="1600" height="900" preserveAspectRatio="none" />
+            <!-- 轻微深邃大气对比压暗层，凸显浮空航线立体纵深 -->
+            <rect x="0" y="45" width="1600" height="600" fill="#04101F" opacity="0.14" />
+
+            <!-- 航向 1：中国 → 东南亚 -->
+            <g class="route-group" data-route="cn-sea">
+              <path class="route-shadow" d="M 342 290 Q 344 350 288 371" stroke-width="6" filter="url(#shadow-blur)" />
+              <path class="route-arc" d="M 342 290 Q 332 342 288 371" stroke="#2DD4BF" stroke-width="6" opacity="0.25" filter="url(#arc-glow)" />
+              <path class="route-arc route-core" d="M 342 290 Q 332 342 288 371" stroke="url(#grad-cn-sea)" stroke-width="3.2" marker-end="url(#arrow-teal)" />
+              <path class="route-arc route-arc-animated" d="M 342 290 Q 332 342 288 371" stroke="#ECFEFF" stroke-width="1.5" opacity="0.75" />
+              <circle r="3.6" fill="#ECFEFF" filter="url(#arc-glow)">
+                <animateMotion dur="3.4s" repeatCount="indefinite" path="M 342 290 Q 332 342 288 371" />
+              </circle>
+              <g filter="url(#tag-shadow)">
+                <rect x="350" y="336" width="174" height="26" rx="13" fill="#07192E" fill-opacity="0.88" stroke="#2DD4BF" stroke-width="1.2" />
+                <text x="437" y="353" text-anchor="middle" fill="#99F6E4" font-size="11.5" font-weight="700" data-i18n="route.cnSea">中国 → 东南亚</text>
+              </g>
+            </g>
+
+            <!-- 航向 2：中国 → 美国（3D 跨太平洋高空抛物线 + 美东延展） -->
+            <g class="route-group" data-route="cn-us">
+              <path class="route-shadow" d="M 342 290 Q 718 148 1088 255" stroke-width="7" filter="url(#shadow-blur)" />
+              <path class="route-arc" d="M 342 290 Q 718 82 1088 255" stroke="#FF6B2C" stroke-width="7.5" opacity="0.28" filter="url(#arc-glow)" />
+              <path class="route-arc route-core" d="M 342 290 Q 718 82 1088 255" stroke="url(#grad-cn-us)" stroke-width="3.6" marker-end="url(#arrow-orange)" />
+              <path class="route-arc route-arc-animated" d="M 342 290 Q 718 82 1088 255" stroke="#FFF7ED" stroke-width="1.6" opacity="0.78" />
+              <path class="route-arc route-core" d="M 1096 260 Q 1216 208 1330 242" stroke="#FF7B42" stroke-width="2.6" stroke-dasharray="6 4" marker-end="url(#arrow-orange)" />
+              <circle r="4.2" fill="#FFF7ED" filter="url(#arc-glow)">
+                <animateMotion dur="5.2s" repeatCount="indefinite" path="M 342 290 Q 718 82 1088 255" />
+              </circle>
+              <g filter="url(#tag-shadow)">
+                <rect x="626" y="160" width="184" height="28" rx="14" fill="#07192E" fill-opacity="0.88" stroke="#FF7B42" stroke-width="1.3" />
+                <text x="718" y="178" text-anchor="middle" fill="#FFCFB8" font-size="12" font-weight="750" data-i18n="route.cnUs">中国 → 美国</text>
+              </g>
+            </g>
+
+            <!-- 航向 3：东南亚 → 美国（3D 跨太平洋南线 + 美东延展） -->
+            <g class="route-group" data-route="sea-us">
+              <path class="route-shadow" d="M 282 376 Q 686 398 1088 263" stroke-width="7" filter="url(#shadow-blur)" />
+              <path class="route-arc" d="M 282 376 Q 686 354 1088 263" stroke="#F59E0B" stroke-width="7" opacity="0.25" filter="url(#arc-glow)" />
+              <path class="route-arc route-core" d="M 282 376 Q 686 354 1088 263" stroke="url(#grad-sea-us)" stroke-width="3.4" marker-end="url(#arrow-amber)" />
+              <path class="route-arc route-arc-animated" d="M 282 376 Q 686 354 1088 263" stroke="#FEFCE8" stroke-width="1.5" opacity="0.72" />
+              <path class="route-arc" d="M 1096 260 Q 1216 220 1330 245" stroke="#FBBF24" stroke-width="2.2" stroke-dasharray="5 4" opacity="0.82" />
+              <circle r="4" fill="#FEFCE8" filter="url(#arc-glow)">
+                <animateMotion dur="5.8s" repeatCount="indefinite" path="M 282 376 Q 686 354 1088 263" />
+              </circle>
+              <g filter="url(#tag-shadow)">
+                <rect x="570" y="322" width="232" height="28" rx="14" fill="#07192E" fill-opacity="0.88" stroke="#FBBF24" stroke-width="1.3" />
+                <text x="686" y="340" text-anchor="middle" fill="#FDE68A" font-size="12" font-weight="750" data-i18n="route.seaUs">东南亚 → 美国</text>
+              </g>
+            </g>
+
+            <!-- 科研级雷达节点与经纬度遥测铭牌 -->
+            <!-- 中国福建制造带 (342, 290) -->
+            <circle cx="342" cy="290" r="14" fill="none" stroke="#FF7B42" stroke-width="1.2" opacity="0.55" class="map-pulse" />
+            <circle cx="342" cy="290" r="8" fill="#FF6B2C" opacity="0.28" />
+            <circle cx="342" cy="290" r="4.8" fill="#FF6B2C" stroke="#FFFFFF" stroke-width="1.8" />
+            <polyline points="342,290 308,256 274,256" fill="none" stroke="rgba(255, 164, 99, 0.85)" stroke-width="1.3" />
+            <g filter="url(#tag-shadow)">
+              <rect x="82" y="232" width="192" height="44" rx="8" fill="#071629" fill-opacity="0.86" stroke="rgba(255, 123, 66, 0.55)" stroke-width="1" />
+              <text x="94" y="250" fill="#FFFFFF" font-size="11.5" font-weight="700" data-i18n="map.nodeChina">中国 · 福建制造带</text>
+              <text x="94" y="267" fill="#FFAB85" font-family="ui-monospace, Menlo, monospace" font-size="10">24.48°N · 118.09°E</text>
+            </g>
+
+            <!-- 东南亚基地 (282, 376) -->
+            <circle cx="282" cy="376" r="14" fill="none" stroke="#2DD4BF" stroke-width="1.2" opacity="0.55" class="map-pulse" />
+            <circle cx="282" cy="376" r="8" fill="#14B8A6" opacity="0.28" />
+            <circle cx="282" cy="376" r="4.8" fill="#14B8A6" stroke="#FFFFFF" stroke-width="1.8" />
+            <polyline points="282,376 252,406 236,406" fill="none" stroke="rgba(45, 212, 191, 0.85)" stroke-width="1.3" />
+            <g filter="url(#tag-shadow)">
+              <rect x="40" y="384" width="196" height="44" rx="8" fill="#071629" fill-opacity="0.86" stroke="rgba(45, 212, 191, 0.55)" stroke-width="1" />
+              <text x="52" y="402" fill="#FFFFFF" font-size="11.5" font-weight="700" data-i18n="map.nodeSea">东南亚 · 越南 / 柬埔寨</text>
+              <text x="52" y="419" fill="#5EEAD4" font-family="ui-monospace, Menlo, monospace" font-size="10">10.82°N · 106.63°E</text>
+            </g>
+
+            <!-- 美国西岸 LA/LB (1096, 260) -->
+            <circle cx="1096" cy="260" r="15" fill="none" stroke="#38BDF8" stroke-width="1.3" opacity="0.6" class="map-pulse" />
+            <circle cx="1096" cy="260" r="8.5" fill="#38BDF8" opacity="0.25" />
+            <circle cx="1096" cy="260" r="5" fill="#0EA5E9" stroke="#FFFFFF" stroke-width="1.8" />
+            <polyline points="1096,260 1064,294 1044,294" fill="none" stroke="rgba(56, 189, 248, 0.85)" stroke-width="1.3" />
+            <g filter="url(#tag-shadow)">
+              <rect x="854" y="272" width="190" height="44" rx="8" fill="#071629" fill-opacity="0.86" stroke="rgba(56, 189, 248, 0.55)" stroke-width="1" />
+              <text x="866" y="290" fill="#FFFFFF" font-size="11.5" font-weight="700" data-i18n="map.nodeUsWest">美国西岸 · LA / LB</text>
+              <text x="866" y="307" fill="#7DD3FC" font-family="ui-monospace, Menlo, monospace" font-size="10">33.74°N · 118.27°W</text>
+            </g>
+
+            <!-- 美国东岸 NY/Savannah (1338, 245) -->
+            <circle cx="1338" cy="245" r="8" fill="#38BDF8" opacity="0.25" />
+            <circle cx="1338" cy="245" r="4.8" fill="#0EA5E9" stroke="#FFFFFF" stroke-width="1.8" />
+            <polyline points="1338,245 1368,214 1384,214" fill="none" stroke="rgba(56, 189, 248, 0.85)" stroke-width="1.3" />
+            <g filter="url(#tag-shadow)">
+              <rect x="1384" y="192" width="196" height="44" rx="8" fill="#071629" fill-opacity="0.86" stroke="rgba(56, 189, 248, 0.55)" stroke-width="1" />
+              <text x="1396" y="210" fill="#FFFFFF" font-size="11.5" font-weight="700" data-i18n="map.nodeUsEast">美国东岸 · NY / Savannah</text>
+              <text x="1396" y="227" fill="#7DD3FC" font-family="ui-monospace, Menlo, monospace" font-size="10">32.08°N · 81.09°W</text>
+            </g>
+          </svg>
+        </div>
+
+        <!-- 三大航向科研仪表图例栏（悬停高亮对应 3D 航线，点击直达方案） -->
+        <div class="route-legend-bar">
+          <a href="solutions.html#lane-c" class="route-legend-card" data-route="cn-sea">
+            <div class="route-legend-left">
+              <span class="route-swatch swatch-cn-sea"></span>
+              <div>
+                <div class="route-code" data-i18n="route.code1">CORRIDOR 01</div>
+                <div class="route-legend-title" data-i18n="route.cnSea">中国 → 东南亚</div>
+                <div class="route-legend-sub" data-i18n="route.cnSeaSub">出海设厂 · 实质性加工协同</div>
+              </div>
+            </div>
+            <span class="route-legend-arrow" data-i18n="route.viewPlan">查看方案 →</span>
+          </a>
+
+          <a href="solutions.html#lane-a" class="route-legend-card" data-route="cn-us">
+            <div class="route-legend-left">
+              <span class="route-swatch swatch-cn-us"></span>
+              <div>
+                <div class="route-code" data-i18n="route.code2">CORRIDOR 02</div>
+                <div class="route-legend-title" data-i18n="route.cnUs">中国 → 美国</div>
+                <div class="route-legend-sub" data-i18n="route.cnUsSub">福建直发 · IOR + DDP 门到门</div>
+              </div>
+            </div>
+            <span class="route-legend-arrow" data-i18n="route.viewPlan">查看方案 →</span>
+          </a>
+
+          <a href="solutions.html#lane-b" class="route-legend-card" data-route="sea-us">
+            <div class="route-legend-left">
+              <span class="route-swatch swatch-sea-us"></span>
+              <div>
+                <div class="route-code" data-i18n="route.code3">CORRIDOR 03</div>
+                <div class="route-legend-title" data-i18n="route.seaUs">东南亚 → 美国</div>
+                <div class="route-legend-sub" data-i18n="route.seaUsSub">越南/柬埔寨 · CBP 溯源与 DDP</div>
+              </div>
+            </div>
+            <span class="route-legend-arrow" data-i18n="route.viewPlan">查看方案 →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 首页极简快捷入口四栏（其余内容全部由导航下拉进入对应子页） -->
+    <section class="section section-compact">
+      <div class="container">
+        <div class="cards-4">
+          <a href="solutions.html" class="quick-card">
+            <span class="quick-card-tag" data-i18n="home.cards.c1Tag">SOLUTIONS · 解决方案</span>
+            <h3 data-i18n="home.cards.c1Title">A / B / C 客群定制与 DDP 五步链路</h3>
+            <p data-i18n="home.cards.c1Desc">针对福建直发、东南亚本地工厂及出海设厂企业，提供分场景 IOR 合规架构与 DDP 门到门交付明细。</p>
+            <span class="quick-card-link" data-i18n="home.cards.c1Link">进入解决方案 →</span>
+          </a>
+
+          <a href="schedules.html" class="quick-card">
+            <span class="quick-card-tag" data-i18n="home.cards.c4Tag">SAILING SCHEDULES · 船期查询</span>
+            <h3 data-i18n="home.cards.c4Title">中国沿海 12 港 → 全球港口船期对话查</h3>
+            <p data-i18n="home.cards.c4Desc">支持在对话窗口直接点选中国沿海起运港、全球目的港与开船船期窗口，一键直连 DDP 询价。</p>
+            <span class="quick-card-link" data-i18n="home.cards.c4Link">进入船期查询 →</span>
+          </a>
+
+          <a href="tools.html#assessment" class="quick-card">
+            <span class="quick-card-tag" data-i18n="home.cards.c2Tag">DIAGNOSTIC · 在线工具</span>
+            <h3 data-i18n="home.cards.c2Title">2027 外国 IOR 与 CBP 风险自测</h3>
+            <p data-i18n="home.cards.c2Desc">1 分钟回答 5 个关键问题，立即评估当前清关敞口并领取《2027 外国 IOR 自查清单（可打印 PDF）》。 </p>
+            <span class="quick-card-link" data-i18n="home.cards.c2Link">开始自测评估 →</span>
+          </a>
+
+          <a href="contact.html" class="quick-card">
+            <span class="quick-card-tag" data-i18n="home.cards.c3Tag">DIRECT CONTACT · 联系顾问</span>
+            <h3 data-i18n="home.cards.c3Title">预约 10 分钟美线合规风险体检</h3>
+            <p data-i18n="home.cards.c3Desc">直连厦门座机 +86 592 5668928 或发送询盘至 anna@tanruiscm.com / sale@tanruiscm.com。</p>
+            <span class="quick-card-link" data-i18n="home.cards.c3Link">立即预约沟通 →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 紧凑三栏页脚 -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div class="footer-logo-wrap">
+            <img src="assets/tanrui-logo.png" alt="Tanrui SCM">
+          </div>
+          <p class="footer-brand-desc" data-i18n="footer.desc"></p>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer.navTitle">方案与合规工具</h4>
+          <ul class="footer-links-2col">
+            <li><a href="solutions.html#capabilities" data-i18n="nav.dd.capabilities">核心合规能力</a></li>
+            <li><a href="schedules.html" data-i18n="nav.schedules">船期查询</a></li>
+            <li><a href="tools.html#assessment" data-i18n="nav.dd.assessment">2027 IOR 风险自测</a></li>
+            <li><a href="solutions.html#lane-a" data-i18n="segments.tabA">A类 · 福建出美制造</a></li>
+            <li><a href="checklist.html" data-i18n="nav.dd.checklist">2027 IOR 自查清单 (PDF)</a></li>
+            <li><a href="solutions.html#workflow" data-i18n="nav.dd.workflow">DDP 五步全链路</a></li>
+            <li><a href="tools.html#faq" data-i18n="nav.dd.faq">常见问题 FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer.col3">官方联络</h4>
+          <ul class="footer-contact-grid">
+            <li class="footer-contact-item"><a id="cfg-site-link" href="https://www.tanruiscm.com">www.tanruiscm.com</a></li>
+            <li class="footer-contact-item"><a id="footer-whatsapp-link" href="https://wa.me/85244266895" target="_blank" rel="noopener noreferrer">WhatsApp: +852 44266895</a></li>
+            <li class="footer-contact-item">Tel: <span id="cfg-landline">+86 592 5668928</span></li>
+            <li class="footer-contact-item"><a id="footer-main-email" href="mailto:anna@tanruiscm.com">anna@tanruiscm.com</a></li>
+            <li class="footer-contact-item">Mob: <span id="cfg-phone">+86 13806063623</span></li>
+            <li class="footer-contact-item"><a id="footer-sales-email" href="mailto:sale@tanruiscm.com">sale@tanruiscm.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="footer.copyright">© 2026 坦锐供应链（Tanrui SCM）· www.tanruiscm.com · 保留所有权利。</span>
+        <span data-i18n="footer.disclaimer"></span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" id="back-home-btn" class="back-home-float no-print" aria-label="Back to Home">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M3 10.5L12 3l9 7.5" />
+      <path d="M5 9.5V20a1 1 0 0 0 1 1h4.5v-5.5h3V21H18a1 1 0 0 0 1-1V9.5" />
+    </svg>
+    <span data-i18n="common.backHome">返回主界面</span>
+  </button>
+
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
