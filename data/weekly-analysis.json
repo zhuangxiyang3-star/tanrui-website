@@ -1,0 +1,291 @@
+{
+  "report_date": "2026-12-13",
+  "generated_at": "2026-12-13T17:11:23",
+  "schedule_cron": "CRON_TZ=Asia/Shanghai 0 1 * * 1",
+  "schedule_label_zh": "每周一 01:00 (北京时间 Asia/Shanghai)",
+  "schedule_label_en": "Every Monday 01:00 (Asia/Shanghai)",
+  "kpis": {
+    "total_corridors": 79,
+    "total_upcoming_sailings": 290,
+    "unique_carriers": 16,
+    "direct_sailings": 246,
+    "transshipment_sailings": 44,
+    "imported_or_live_sailings": 0,
+    "weekly_reference_sailings": 290
+  },
+  "highlights_zh": [
+    "华东/全国核心美西快线：上海 → 洛杉矶覆盖 10 家船东（最快 11 天 美森快船 (Matson) CLX）；厦门 → 洛杉矶覆盖 13 家船东（最快 13 天）。",
+    "全沿海网络覆盖 12 大口岸（大连/天津/青岛/连云港/上海/宁波/福州/厦门/深圳/广州/钦州/香港）、79 条国际航线、290 个未来两周班次（直航 246 / 中转 44）。",
+    "较上周变化：新增航线服务 0 条、移除 0 条、航程天数变动 0 项。",
+    "提示：当前使用本地船期总表运行；在 .env 填入商业船期 API 密钥或网易企业邮箱 IMAP 后，每周一 01:00 将自动增量抓取外部一手船期。"
+  ],
+  "highlights_en": [
+    "China Coastal -> USWC express: Shanghai -> Los Angeles covers 10 carriers (fastest 11d via Matson Navigation); Xiamen -> Los Angeles covers 13 carriers (fastest 13d).",
+    "Nationwide network covers 12 coastal hubs, 79 China-to-Global corridors, and 290 two-week sailings (246 direct / 44 transshipment).",
+    "Week-over-week delta: +0 added, -0 removed, 0 transit-time adjustments.",
+    "Note: Running on local master timetable; add a commercial schedule API key or IMAP credentials in .env for automated external Monday 01:00 pulls."
+  ],
+  "top_corridors": [
+    {
+      "origin_code": "CNSHA",
+      "origin_zh": "上海",
+      "origin_en": "Shanghai",
+      "destination_code": "USLAX",
+      "destination_zh": "洛杉矶",
+      "destination_en": "Los Angeles",
+      "sailings_count": 20,
+      "carrier_count": 10,
+      "carriers": [
+        "CMDU",
+        "COSU",
+        "EGLV",
+        "HLCU",
+        "MAEU",
+        "MATS",
+        "MSCU",
+        "ONEY",
+        "OOLU",
+        "ZIMU"
+      ],
+      "direct_count": 20,
+      "transshipment_count": 0,
+      "fastest_days": 11,
+      "fastest_carrier_code": "MATS",
+      "fastest_carrier_zh": "美森快船 (Matson)",
+      "fastest_carrier_en": "Matson Navigation",
+      "fastest_service": "CLX",
+      "earliest_etd": "2026-12-14",
+      "earliest_carrier_zh": "地中海航运 (MSC)",
+      "earliest_carrier_en": "MSC",
+      "alliances": {
+        "Gemini Cooperation": 4,
+        "MSC Independent": 2,
+        "Matson Express": 2,
+        "OCEAN Alliance": 8,
+        "Premier Alliance": 2,
+        "ZIM Independent": 2
+      }
+    },
+    {
+      "origin_code": "CNNGB",
+      "origin_zh": "宁波",
+      "origin_en": "Ningbo",
+      "destination_code": "USLAX",
+      "destination_zh": "洛杉矶",
+      "destination_en": "Los Angeles",
+      "sailings_count": 18,
+      "carrier_count": 9,
+      "carriers": [
+        "CMDU",
+        "COSU",
+        "EGLV",
+        "MAEU",
+        "MATS",
+        "MSCU",
+        "ONEY",
+        "OOLU",
+        "ZIMU"
+      ],
+      "direct_count": 18,
+      "transshipment_count": 0,
+      "fastest_days": 12,
+      "fastest_carrier_code": "MATS",
+      "fastest_carrier_zh": "美森快船 (Matson)",
+      "fastest_carrier_en": "Matson Navigation",
+      "fastest_service": "CLX",
+      "earliest_etd": "2026-12-14",
+      "earliest_carrier_zh": "中远海运 (COSCO)",
+      "earliest_carrier_en": "COSCO Shipping",
+      "alliances": {
+        "Gemini Cooperation": 2,
+        "MSC Independent": 2,
+        "Matson Express": 2,
+        "OCEAN Alliance": 8,
+        "Premier Alliance": 2,
+        "ZIM Independent": 2
+      }
+    },
+    {
+      "origin_code": "CNSZX",
+      "origin_zh": "深圳",
+      "origin_en": "Shenzhen",
+      "destination_code": "USLAX",
+      "destination_zh": "洛杉矶",
+      "destination_en": "Los Angeles",
+      "sailings_count": 18,
+      "carrier_count": 9,
+      "carriers": [
+        "CMDU",
+        "COSU",
+        "EGLV",
+        "MAEU",
+        "MSCU",
+        "ONEY",
+        "OOLU",
+        "YMLU",
+        "ZIMU"
+      ],
+      "direct_count": 18,
+      "transshipment_count": 0,
+      "fastest_days": 13,
+      "fastest_carrier_code": "ZIMU",
+      "fastest_carrier_zh": "以星航运 (ZIM)",
+      "fastest_carrier_en": "ZIM Integrated",
+      "fastest_service": "ZEX",
+      "earliest_etd": "2026-12-14",
+      "earliest_carrier_zh": "地中海航运 (MSC)",
+      "earliest_carrier_en": "MSC",
+      "alliances": {
+        "Gemini Cooperation": 2,
+        "MSC Independent": 2,
+        "OCEAN Alliance": 8,
+        "Premier Alliance": 4,
+        "ZIM Independent": 2
+      }
+    },
+    {
+      "origin_code": "CNSHA",
+      "origin_zh": "上海",
+      "origin_en": "Shanghai",
+      "destination_code": "NLRTM",
+      "destination_zh": "鹿特丹",
+      "destination_en": "Rotterdam",
+      "sailings_count": 4,
+      "carrier_count": 2,
+      "carriers": [
+        "COSU",
+        "MAEU"
+      ],
+      "direct_count": 4,
+      "transshipment_count": 0,
+      "fastest_days": 30,
+      "fastest_carrier_code": "COSU",
+      "fastest_carrier_zh": "中远海运 (COSCO)",
+      "fastest_carrier_en": "COSCO Shipping",
+      "fastest_service": "AEU1",
+      "earliest_etd": "2026-12-14",
+      "earliest_carrier_zh": "中远海运 (COSCO)",
+      "earliest_carrier_en": "COSCO Shipping",
+      "alliances": {
+        "Gemini Cooperation": 2,
+        "OCEAN Alliance": 2
+      }
+    },
+    {
+      "origin_code": "CNSHA",
+      "origin_zh": "上海",
+      "origin_en": "Shanghai",
+      "destination_code": "USNYC",
+      "destination_zh": "纽约",
+      "destination_en": "New York",
+      "sailings_count": 4,
+      "carrier_count": 2,
+      "carriers": [
+        "COSU",
+        "EGLV"
+      ],
+      "direct_count": 4,
+      "transshipment_count": 0,
+      "fastest_days": 29,
+      "fastest_carrier_code": "EGLV",
+      "fastest_carrier_zh": "长荣海运 (EMC)",
+      "fastest_carrier_en": "Evergreen Marine",
+      "fastest_service": "AWE",
+      "earliest_etd": "2026-12-17",
+      "earliest_carrier_zh": "长荣海运 (EMC)",
+      "earliest_carrier_en": "Evergreen Marine",
+      "alliances": {
+        "OCEAN Alliance": 4
+      }
+    },
+    {
+      "origin_code": "CNSZX",
+      "origin_zh": "深圳",
+      "origin_en": "Shenzhen",
+      "destination_code": "USNYC",
+      "destination_zh": "纽约",
+      "destination_en": "New York",
+      "sailings_count": 4,
+      "carrier_count": 2,
+      "carriers": [
+        "COSU",
+        "ONEY"
+      ],
+      "direct_count": 4,
+      "transshipment_count": 0,
+      "fastest_days": 29,
+      "fastest_carrier_code": "ONEY",
+      "fastest_carrier_zh": "海洋网联 (ONE)",
+      "fastest_carrier_en": "ONE (Ocean Network Express)",
+      "fastest_service": "EC2",
+      "earliest_etd": "2026-12-16",
+      "earliest_carrier_zh": "海洋网联 (ONE)",
+      "earliest_carrier_en": "ONE (Ocean Network Express)",
+      "alliances": {
+        "OCEAN Alliance": 2,
+        "Premier Alliance": 2
+      }
+    },
+    {
+      "origin_code": "CNNGB",
+      "origin_zh": "宁波",
+      "origin_en": "Ningbo",
+      "destination_code": "AEJEA",
+      "destination_zh": "杰贝阿里(迪拜)",
+      "destination_en": "Jebel Ali",
+      "sailings_count": 2,
+      "carrier_count": 1,
+      "carriers": [
+        "COSU"
+      ],
+      "direct_count": 2,
+      "transshipment_count": 0,
+      "fastest_days": 20,
+      "fastest_carrier_code": "COSU",
+      "fastest_carrier_zh": "中远海运 (COSCO)",
+      "fastest_carrier_en": "COSCO Shipping",
+      "fastest_service": "MEX4",
+      "earliest_etd": "2026-12-17",
+      "earliest_carrier_zh": "中远海运 (COSCO)",
+      "earliest_carrier_en": "COSCO Shipping",
+      "alliances": {
+        "OCEAN Alliance": 2
+      }
+    },
+    {
+      "origin_code": "CNNGB",
+      "origin_zh": "宁波",
+      "origin_en": "Ningbo",
+      "destination_code": "BEANR",
+      "destination_zh": "安特卫普",
+      "destination_en": "Antwerp",
+      "sailings_count": 2,
+      "carrier_count": 1,
+      "carriers": [
+        "MSCU"
+      ],
+      "direct_count": 2,
+      "transshipment_count": 0,
+      "fastest_days": 33,
+      "fastest_carrier_code": "MSCU",
+      "fastest_carrier_zh": "地中海航运 (MSC)",
+      "fastest_carrier_en": "MSC",
+      "fastest_service": "SILK",
+      "earliest_etd": "2026-12-20",
+      "earliest_carrier_zh": "地中海航运 (MSC)",
+      "earliest_carrier_en": "MSC",
+      "alliances": {
+        "MSC Independent": 2
+      }
+    }
+  ],
+  "week_over_week": {
+    "baseline_initialized": false,
+    "added_services": 0,
+    "added_examples": [],
+    "removed_services": 0,
+    "removed_examples": [],
+    "transit_changes": []
+  },
+  "report_file": "/Users/zhuangyang/Documents/tanrui-AI-WOKRSPAC/tanrui_schedule_service/data/weekly_reports/2026-12-13_weekly_schedule_analysis.md"
+}
