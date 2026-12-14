@@ -304,6 +304,30 @@
     }
   ];
 
+  const CARRIER_WEBSITES = {
+    COSU: "https://elines.coscoshipping.com/ebusiness/sailingSchedule/searchByCity",
+    OOLU: "https://www.oocl.com/eng/ourservices/eservices/sailingschedule/Pages/default.aspx",
+    EGLV: "https://ss.shipmentlink.com/tvs2/jsp/TVS2_InteractiveSchedule.jsp",
+    CMDU: "https://www.cma-cgm.com/ebusiness/schedules/routing-finder",
+    MAEU: "https://www.maersk.com/schedules/pointToPoint",
+    HLCU: "https://www.hapag-lloyd.com/en/online-business/schedules/interactive-schedule.html",
+    MSCU: "https://www.msc.com/en/search-a-schedule",
+    ONEY: "https://ecomm.one-line.com/one-ecom/schedule/point-to-point-schedule",
+    HDMU: "https://www.hmm21.com/e-service/general/schedule/ScheduleMainPost.do",
+    YMLU: "https://www.yangming.com/e-service/schedule/PointToPoint.aspx",
+    ZIMU: "https://www.zim.com/schedules/point-to-point",
+    WHLC: "https://www.wanhai.com/views/skd/SkdByPort.xhtml",
+    MATS: "https://www.matson.com/shipment-tracking.html",
+    PCIU: "https://www.pilship.com/digital-solutions/?tab=customer&id=schedules",
+    SITC: "https://www.sitcline.com/schedule/pointToPoint",
+    KMTC: "https://www.ekmtc.com/index.html#/schedule/point-to-point",
+    TSLI: "https://www.tslines.com/en/e-service/schedule",
+    IALU: "https://www.interasia.cc/schedule",
+    SNKO: "https://ebiz.sinokor.co.kr/Schedule",
+    HALU: "https://www.heungaline.com/",
+    RCLU: "https://www.rclgroup.com/RoutingFinder.aspx"
+  };
+
   const state = {
     lang: getLang(),
     corridor: "sea_us",
@@ -311,6 +335,7 @@
     staticPorts: [],
     staticPortsMap: new Map(),
     staticSchedules: [],
+    carrierMap: {},
     adapters: DEFAULT_ADAPTERS.slice(),
     origin: null,
     destination: null,
@@ -395,6 +420,7 @@
     if (schedRes.ok) {
       const sJson = await schedRes.json();
       const carriers = sJson.carriers || {};
+      state.carrierMap = carriers;
       state.staticSchedules = (sJson.schedules || []).map((r) => {
         const c = carriers[r.carrier_code] || {};
         return Object.assign(
@@ -402,6 +428,7 @@
             carrier_zh: c.zh || r.carrier_code,
             carrier_en: c.en || r.carrier_code,
             alliance: c.alliance || "Independent",
+            carrier_url: c.website || CARRIER_WEBSITES[r.carrier_code] || "",
             source_id: "local_excel",
             source_label_zh: "周班参考船期 (Excel)",
             source_label_en: "Weekly Schedule (Excel)",
@@ -661,9 +688,48 @@
         ? ["船东 / 联盟", "航线 / 船名航次", "起运码头 & 截关", "ETD → ETA & 航程", "直航 / 数据源", "操作"]
         : ["Carrier / Alliance", "Service / Vessel", "Terminal & Cutoffs", "ETD → ETA & Transit", "Routing / Source", "Action"];
 
+    const uniqueCarrierMap = new Map();
+    list.forEach((rec) => {
+      if (!uniqueCarrierMap.has(rec.carrier_code)) {
+        const cMeta = state.carrierMap[rec.carrier_code] || {};
+        const url = rec.carrier_url || cMeta.website || CARRIER_WEBSITES[rec.carrier_code] || "";
+        if (url) {
+          uniqueCarrierMap.set(rec.carrier_code, {
+            code: rec.carrier_code,
+            name: state.lang === "zh" ? rec.carrier_zh : rec.carrier_en,
+            url
+          });
+        }
+      }
+    });
+    const carrierLinks = Array.from(uniqueCarrierMap.values());
+    const carrierLinksBarHtml = carrierLinks.length
+      ? `
+        <div class="sched-carrier-links-bar">
+          <div class="sched-carrier-links-label">
+            ${
+              state.lang === "zh"
+                ? `本航线船司官网直达（${carrierLinks.length} 家）：`
+                : `Carrier Official Portals (${carrierLinks.length}):`
+            }
+          </div>
+          <div class="sched-carrier-links-list">
+            ${carrierLinks
+              .map(
+                (item) =>
+                  `<a class="sched-carrier-link-pill" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer"><strong>${escapeHtml(item.code)}</strong><span>${escapeHtml(item.name)}</span><span class="sched-ext-arrow">↗</span></a>`
+              )
+              .join("")}
+          </div>
+        </div>
+      `
+      : "";
+
     const rowsHtml = list
       .map((rec, idx) => {
         const carrierName = state.lang === "zh" ? rec.carrier_zh : rec.carrier_en;
+        const cMeta = state.carrierMap[rec.carrier_code] || {};
+        const carrierUrl = rec.carrier_url || cMeta.website || CARRIER_WEBSITES[rec.carrier_code] || "";
         const isDirect = rec.route_type === "direct";
         const routeBadge = isDirect
           ? `<span class="sched-badge is-direct">${state.lang === "zh" ? "直航 Direct" : "Direct"}</span>`
@@ -683,6 +749,11 @@
                 <span class="sched-scac">${escapeHtml(rec.carrier_code)}</span>
                 <span class="sched-carrier-name">${escapeHtml(carrierName)}</span>
                 <span class="sched-alliance">${escapeHtml(rec.alliance)}</span>
+                ${
+                  carrierUrl
+                    ? `<a class="sched-carrier-site" href="${escapeHtml(carrierUrl)}" target="_blank" rel="noopener noreferrer">${state.lang === "zh" ? "船司官网 ↗" : "Official Site ↗"}</a>`
+                    : ""
+                }
               </div>
             </td>
             <td>
@@ -720,6 +791,7 @@
       .join("");
 
     wrap.innerHTML = `
+      ${carrierLinksBarHtml}
       <table class="sched-table">
         <thead>
           <tr>${headers.map((h) => `<th>${escapeHtml(h)}</th>`).join("")}</tr>
