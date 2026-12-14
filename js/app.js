@@ -98,7 +98,7 @@
     setText("cfg-phone", cfg.phone || "+86 13806063623");
     setText("cfg-whatsapp", cfg.whatsapp || "+852 44266895");
     setText("cfg-main-email", cfg.mainEmail || "anna@tanruiscm.com");
-    setText("cfg-sales-email", cfg.salesEmail || "sale@tanruiscm.com");
+    setText("cfg-sales-email", cfg.salesEmail || "sales@tanruiscm.com");
 
     const origins = currentLang === "zh" ? cfg.originsZh : cfg.originsEn;
     const dests = currentLang === "zh" ? cfg.destinationsZh : cfg.destinationsEn;
@@ -407,8 +407,8 @@
     if (answers.q3 === "high" || answers.q3 === "med") {
       recs.push(
         isZh
-          ? "立即由坦锐自有美国关务团队核查现有 IOR 主体与 Continuous Bond 额度，制定 2027 年 1 月 5 日新规平滑切换方案。"
-          : "Have Tanrui SCM's in-house U.S. customs team audit your active IOR entity and Continuous Bond sizing ahead of the Jan 5, 2027 deadline."
+          ? "立即由坦锐自有美国团队 + 持牌报关行协作核查现有 IOR 主体与 Continuous Bond 额度，制定 2027 年 1 月 5 日新规平滑切换方案。"
+          : "Have Tanrui SCM's U.S. team and licensed U.S. customs broker audit your active IOR entity and Continuous Bond sizing ahead of the Jan 5, 2027 deadline."
       );
     } else {
       recs.push(
@@ -679,7 +679,7 @@
 
     if (mailtoBtn) {
       const toEmail = cfg.mainEmail || "anna@tanruiscm.com";
-      const ccEmail = cfg.salesEmail || "sale@tanruiscm.com";
+      const ccEmail = cfg.salesEmail || "sales@tanruiscm.com";
       const subject = encodeURIComponent(
         currentLang === "zh"
           ? `【坦锐官网咨询】${record.company_name} - ${record.segment}`

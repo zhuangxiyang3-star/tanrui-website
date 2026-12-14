@@ -37,7 +37,7 @@ tanrui_website/
 - 移动电话 / 微信：`+86 13806063623`
 - WhatsApp：`+852 44266895`
 - 主邮箱：`anna@tanruiscm.com`
-- 业务邮箱：`sale@tanruiscm.com`
+- 业务邮箱：`sales@tanruiscm.com`
 
 ## 本地预览与合规质检
 
@@ -66,11 +66,11 @@ python3 -m http.server 8765 --directory tanrui_website
 
 ## 将 `www.tanruiscm.com` 绑定至静态托管并保留网易企业邮箱指南
 
-由于您的域名 `tanruiscm.com` 正在使用**网易企业邮箱**（收发 `anna@tanruiscm.com` 与 `sale@tanruiscm.com`），绑定官网时只需确保**保留原有邮箱解析记录不动**即可做到零中断上线：
+由于您的域名 `tanruiscm.com` 正在使用**网易企业邮箱**（收发 `anna@tanruiscm.com` 与 `sales@tanruiscm.com`），绑定官网时只需确保**保留原有邮箱解析记录不动**即可做到零中断上线：
 
 1. **部署静态站点**：将 `tanrui_website/` 目录部署到 Cloudflare Pages、Vercel、GitHub Pages（已内置 `CNAME` 文件）或国内阿里云/腾讯云静态托管，并在平台后台添加自定义域名 `www.tanruiscm.com`。
 2. **在您的域名 DNS 管理后台（网易/阿里云/万网等）核对以下记录**：
-   - **严禁删除或修改**现有的 `MX`、`TXT`（SPF/DKIM/DMARC）以及 `mail` / `pop` / `smtp` / `imap` 相关记录——这保证 `anna@tanruiscm.com` 和 `sale@tanruiscm.com` 邮件收发 100% 不受影响。
+   - **严禁删除或修改**现有的 `MX`、`TXT`（SPF/DKIM/DMARC）以及 `mail` / `pop` / `smtp` / `imap` 相关记录——这保证 `anna@tanruiscm.com` 和 `sales@tanruiscm.com` 邮件收发 100% 不受影响。
    - **新增或更新 `www` 记录**：记录类型选 `CNAME`，主机记录填 `www`，记录值填静态托管平台分配的域名（如 `<project>.pages.dev` 或 `cname.vercel-dns.com`）。
    - **可选根域名跳转**：若希望访问 `tanruiscm.com` 自动跳转到 `www.tanruiscm.com`，可在支持根域 CNAME/URL 显性转发的 DNS 服务商处配置 `@` → `https://www.tanruiscm.com`（切勿用带冲突的 `@` CNAME 覆盖 `MX` 记录）。
 3. **开启 HTTPS**：待 DNS 生效（通常 5–15 分钟）后，在托管平台一键签发免费 SSL 证书，即实现 `https://www.tanruiscm.com` 安全访问。
