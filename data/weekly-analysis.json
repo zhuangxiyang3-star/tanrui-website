@@ -1,28 +1,28 @@
 {
-  "report_date": "2026-12-13",
-  "generated_at": "2026-12-13T17:11:23",
+  "report_date": "2026-12-14",
+  "generated_at": "2026-12-14T12:58:34",
   "schedule_cron": "CRON_TZ=Asia/Shanghai 0 1 * * 1",
   "schedule_label_zh": "每周一 01:00 (北京时间 Asia/Shanghai)",
   "schedule_label_en": "Every Monday 01:00 (Asia/Shanghai)",
   "kpis": {
-    "total_corridors": 79,
-    "total_upcoming_sailings": 290,
+    "total_corridors": 547,
+    "total_upcoming_sailings": 1706,
     "unique_carriers": 16,
-    "direct_sailings": 246,
-    "transshipment_sailings": 44,
+    "direct_sailings": 578,
+    "transshipment_sailings": 1128,
     "imported_or_live_sailings": 0,
-    "weekly_reference_sailings": 290
+    "weekly_reference_sailings": 1706
   },
   "highlights_zh": [
     "华东/全国核心美西快线：上海 → 洛杉矶覆盖 10 家船东（最快 11 天 美森快船 (Matson) CLX）；厦门 → 洛杉矶覆盖 13 家船东（最快 13 天）。",
-    "全沿海网络覆盖 12 大口岸（大连/天津/青岛/连云港/上海/宁波/福州/厦门/深圳/广州/钦州/香港）、79 条国际航线、290 个未来两周班次（直航 246 / 中转 44）。",
-    "较上周变化：新增航线服务 0 条、移除 0 条、航程天数变动 0 项。",
+    "全沿海网络覆盖 22 大口岸（大连/天津/青岛/连云港/上海/宁波/福州/厦门/深圳/广州/钦州/香港）、547 条国际航线、1706 个未来两周班次（直航 578 / 中转 1128）。",
+    "较上周变化：新增航线服务 708 条、移除 0 条、航程天数变动 0 项。",
     "提示：当前使用本地船期总表运行；在 .env 填入商业船期 API 密钥或网易企业邮箱 IMAP 后，每周一 01:00 将自动增量抓取外部一手船期。"
   ],
   "highlights_en": [
     "China Coastal -> USWC express: Shanghai -> Los Angeles covers 10 carriers (fastest 11d via Matson Navigation); Xiamen -> Los Angeles covers 13 carriers (fastest 13d).",
-    "Nationwide network covers 12 coastal hubs, 79 China-to-Global corridors, and 290 two-week sailings (246 direct / 44 transshipment).",
-    "Week-over-week delta: +0 added, -0 removed, 0 transit-time adjustments.",
+    "Nationwide network covers 22 coastal hubs, 547 China-to-Global corridors, and 1706 two-week sailings (578 direct / 1128 transshipment).",
+    "Week-over-week delta: +708 added, -0 removed, 0 transit-time adjustments.",
     "Note: Running on local master timetable; add a commercial schedule API key or IMAP credentials in .env for automated external Monday 01:00 pulls."
   ],
   "top_corridors": [
@@ -31,7 +31,7 @@
       "origin_zh": "上海",
       "origin_en": "Shanghai",
       "destination_code": "USLAX",
-      "destination_zh": "洛杉矶",
+      "destination_zh": "洛杉矶港",
       "destination_en": "Los Angeles",
       "sailings_count": 20,
       "carrier_count": 10,
@@ -54,9 +54,9 @@
       "fastest_carrier_zh": "美森快船 (Matson)",
       "fastest_carrier_en": "Matson Navigation",
       "fastest_service": "CLX",
-      "earliest_etd": "2026-12-14",
-      "earliest_carrier_zh": "地中海航运 (MSC)",
-      "earliest_carrier_en": "MSC",
+      "earliest_etd": "2026-12-15",
+      "earliest_carrier_zh": "马士基 (MSK)",
+      "earliest_carrier_en": "Maersk",
       "alliances": {
         "Gemini Cooperation": 4,
         "MSC Independent": 2,
@@ -71,7 +71,7 @@
       "origin_zh": "宁波",
       "origin_en": "Ningbo",
       "destination_code": "USLAX",
-      "destination_zh": "洛杉矶",
+      "destination_zh": "洛杉矶港",
       "destination_en": "Los Angeles",
       "sailings_count": 18,
       "carrier_count": 9,
@@ -93,9 +93,9 @@
       "fastest_carrier_zh": "美森快船 (Matson)",
       "fastest_carrier_en": "Matson Navigation",
       "fastest_service": "CLX",
-      "earliest_etd": "2026-12-14",
-      "earliest_carrier_zh": "中远海运 (COSCO)",
-      "earliest_carrier_en": "COSCO Shipping",
+      "earliest_etd": "2026-12-15",
+      "earliest_carrier_zh": "美森快船 (Matson)",
+      "earliest_carrier_en": "Matson Navigation",
       "alliances": {
         "Gemini Cooperation": 2,
         "MSC Independent": 2,
@@ -110,7 +110,7 @@
       "origin_zh": "深圳",
       "origin_en": "Shenzhen",
       "destination_code": "USLAX",
-      "destination_zh": "洛杉矶",
+      "destination_zh": "洛杉矶港",
       "destination_en": "Los Angeles",
       "sailings_count": 18,
       "carrier_count": 9,
@@ -132,9 +132,9 @@
       "fastest_carrier_zh": "以星航运 (ZIM)",
       "fastest_carrier_en": "ZIM Integrated",
       "fastest_service": "ZEX",
-      "earliest_etd": "2026-12-14",
-      "earliest_carrier_zh": "地中海航运 (MSC)",
-      "earliest_carrier_en": "MSC",
+      "earliest_etd": "2026-12-15",
+      "earliest_carrier_zh": "以星航运 (ZIM)",
+      "earliest_carrier_en": "ZIM Integrated",
       "alliances": {
         "Gemini Cooperation": 2,
         "MSC Independent": 2,
@@ -163,9 +163,9 @@
       "fastest_carrier_zh": "中远海运 (COSCO)",
       "fastest_carrier_en": "COSCO Shipping",
       "fastest_service": "AEU1",
-      "earliest_etd": "2026-12-14",
-      "earliest_carrier_zh": "中远海运 (COSCO)",
-      "earliest_carrier_en": "COSCO Shipping",
+      "earliest_etd": "2026-12-16",
+      "earliest_carrier_zh": "马士基 (MSK)",
+      "earliest_carrier_en": "Maersk",
       "alliances": {
         "Gemini Cooperation": 2,
         "OCEAN Alliance": 2
@@ -176,8 +176,8 @@
       "origin_zh": "上海",
       "origin_en": "Shanghai",
       "destination_code": "USNYC",
-      "destination_zh": "纽约",
-      "destination_en": "New York",
+      "destination_zh": "纽约/新泽西港",
+      "destination_en": "New York / New Jersey",
       "sailings_count": 4,
       "carrier_count": 2,
       "carriers": [
@@ -203,8 +203,8 @@
       "origin_zh": "深圳",
       "origin_en": "Shenzhen",
       "destination_code": "USNYC",
-      "destination_zh": "纽约",
-      "destination_en": "New York",
+      "destination_zh": "纽约/新泽西港",
+      "destination_en": "New York / New Jersey",
       "sailings_count": 4,
       "carrier_count": 2,
       "carriers": [
@@ -281,11 +281,22 @@
   ],
   "week_over_week": {
     "baseline_initialized": false,
-    "added_services": 0,
-    "added_examples": [],
+    "added_services": 708,
+    "added_examples": [
+      "CNDLC->USATL|COSU|IPI-MW",
+      "CNDLC->USBAL|MSCU|USEC",
+      "CNDLC->USCHI|COSU|IPI-MW",
+      "CNDLC->USCHS|COSU|AWE2",
+      "CNDLC->USCMH|COSU|IPI-MW",
+      "CNDLC->USDFW|COSU|IPI-MW",
+      "CNDLC->USDTT|COSU|IPI-MW",
+      "CNDLC->USHOU|COSU|GME",
+      "CNDLC->USIND|COSU|IPI-MW",
+      "CNDLC->USJAX|OOLU|EC3"
+    ],
     "removed_services": 0,
     "removed_examples": [],
     "transit_changes": []
   },
-  "report_file": "/Users/zhuangyang/Documents/tanrui-AI-WOKRSPAC/tanrui_schedule_service/data/weekly_reports/2026-12-13_weekly_schedule_analysis.md"
+  "report_file": "/Users/zhuangyang/Documents/tanrui-AI-WOKRSPAC/tanrui_schedule_service/data/weekly_reports/2026-12-14_weekly_schedule_analysis.md"
 }

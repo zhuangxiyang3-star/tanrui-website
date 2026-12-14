@@ -13,6 +13,57 @@
 
   const cfg = window.TANRUI_CONFIG || {};
 
+  const SEA_HUB_GROUPS = [
+    {
+      id: "sea_all",
+      zh: "东南亚汇总",
+      en: "All Southeast Asia",
+      ports: [
+        { code: "SEAALL", zh: "东南亚全部口岸 (越/柬/泰/马)", en: "All Southeast Asia (VN/KH/TH/MY)", country_zh: "东南亚", country_en: "Southeast Asia", region: "越/柬/泰/马" }
+      ]
+    },
+    {
+      id: "vn",
+      zh: "越南 (Vietnam)",
+      en: "Vietnam",
+      ports: [
+        { code: "VNSGN", zh: "胡志明港(越)", en: "Ho Chi Minh / Cat Lai", country_zh: "越南", country_en: "Vietnam", region: "东南亚" },
+        { code: "VNHPH", zh: "海防港(越)", en: "Hai Phong", country_zh: "越南", country_en: "Vietnam", region: "东南亚" },
+        { code: "VNDAD", zh: "岘港(越)", en: "Da Nang", country_zh: "越南", country_en: "Vietnam", region: "东南亚" }
+      ]
+    },
+    {
+      id: "kh",
+      zh: "柬埔寨 (Cambodia)",
+      en: "Cambodia",
+      ports: [
+        { code: "KHKOS", zh: "西哈努克港(柬)", en: "Sihanoukville", country_zh: "柬埔寨", country_en: "Cambodia", region: "东南亚" },
+        { code: "KHPNH", zh: "金边港(柬)", en: "Phnom Penh", country_zh: "柬埔寨", country_en: "Cambodia", region: "东南亚" }
+      ]
+    },
+    {
+      id: "th",
+      zh: "泰国 (Thailand)",
+      en: "Thailand",
+      ports: [
+        { code: "THLCH", zh: "林查班港(泰)", en: "Laem Chabang", country_zh: "泰国", country_en: "Thailand", region: "东南亚" },
+        { code: "THBKK", zh: "曼谷港(泰)", en: "Bangkok Port", country_zh: "泰国", country_en: "Thailand", region: "东南亚" }
+      ]
+    },
+    {
+      id: "my",
+      zh: "马来西亚 (Malaysia)",
+      en: "Malaysia",
+      ports: [
+        { code: "MYPKG", zh: "巴生港(马)", en: "Port Klang", country_zh: "马来西亚", country_en: "Malaysia", region: "东南亚" },
+        { code: "MYTPP", zh: "丹戎帕拉帕斯港(马)", en: "Tanjung Pelepas", country_zh: "马来西亚", country_en: "Malaysia", region: "东南亚" },
+        { code: "MYPEN", zh: "槟城港(马)", en: "Penang", country_zh: "马来西亚", country_en: "Malaysia", region: "东南亚" }
+      ]
+    }
+  ];
+
+  const SEA_HUBS = SEA_HUB_GROUPS.reduce((acc, g) => acc.concat(g.ports), []);
+
   const COASTAL_HUBS = [
     { code: "CNALL", zh: "中国全沿海 (12港)", en: "All China Coastal (12)", country_zh: "中国", country_en: "China", region: "East Asia" },
     { code: "CNDLC", zh: "大连", en: "Dalian", country_zh: "中国", country_en: "China", region: "North China" },
@@ -29,26 +80,60 @@
     { code: "HKHKG", zh: "香港", en: "Hong Kong", country_zh: "中国香港", country_en: "Hong Kong", region: "South China" }
   ];
 
-  const GLOBAL_DEST_REGIONS = [
+  const US_DEST_REGIONS = [
     {
       id: "us_west",
-      zh: "北美西岸",
-      en: "North America West",
+      zh: "美西 (5 港)",
+      en: "U.S. West Coast (5 Ports)",
       ports: [
-        { code: "USLAX", zh: "洛杉矶", en: "Los Angeles" },
-        { code: "USLGB", zh: "长滩", en: "Long Beach" },
-        { code: "USOAK", zh: "奥克兰(美)", en: "Oakland" },
-        { code: "CAVAN", zh: "温哥华", en: "Vancouver" }
+        { code: "USLAX", zh: "洛杉矶港", en: "Los Angeles" },
+        { code: "USLGB", zh: "长滩港", en: "Long Beach" },
+        { code: "USOAK", zh: "奥克兰港", en: "Oakland" },
+        { code: "USSEA", zh: "西雅图港", en: "Seattle" },
+        { code: "USTIW", zh: "塔科马港", en: "Tacoma" }
+      ]
+    },
+    {
+      id: "us_midwest",
+      zh: "美中内陆 IPI (10 点)",
+      en: "U.S. Midwest IPI Rail/Truck (10 Hubs)",
+      ports: [
+        { code: "USCHI", zh: "芝加哥", en: "Chicago" },
+        { code: "USDFW", zh: "达拉斯/沃斯堡", en: "Dallas / Fort Worth" },
+        { code: "USATL", zh: "亚特兰大", en: "Atlanta" },
+        { code: "USMEM", zh: "孟菲斯", en: "Memphis" },
+        { code: "USMKC", zh: "堪萨斯城", en: "Kansas City" },
+        { code: "USCMH", zh: "哥伦布", en: "Columbus" },
+        { code: "USDTT", zh: "底特律", en: "Detroit" },
+        { code: "USMSP", zh: "明尼阿波利斯", en: "Minneapolis" },
+        { code: "USIND", zh: "印第安纳波利斯", en: "Indianapolis" },
+        { code: "USSTL", zh: "圣路易斯", en: "St. Louis" }
       ]
     },
     {
       id: "us_east",
-      zh: "北美东岸",
-      en: "North America East",
+      zh: "美东及美湾 (9 港)",
+      en: "U.S. East & Gulf Coast (9 Ports)",
       ports: [
-        { code: "USNYC", zh: "纽约", en: "New York" },
-        { code: "USSAV", zh: "萨凡纳", en: "Savannah" }
+        { code: "USNYC", zh: "纽约/新泽西港", en: "New York / New Jersey" },
+        { code: "USSAV", zh: "萨凡纳港", en: "Savannah" },
+        { code: "USORF", zh: "诺福克港", en: "Norfolk" },
+        { code: "USCHS", zh: "查尔斯顿港", en: "Charleston" },
+        { code: "USBAL", zh: "巴尔的摩港", en: "Baltimore" },
+        { code: "USMIA", zh: "迈阿密港", en: "Miami" },
+        { code: "USPEF", zh: "埃弗格雷斯港", en: "Port Everglades" },
+        { code: "USJAX", zh: "杰克逊维尔港", en: "Jacksonville" },
+        { code: "USHOU", zh: "休斯顿港", en: "Houston" }
       ]
+    }
+  ];
+
+  const GLOBAL_DEST_REGIONS = US_DEST_REGIONS.concat([
+    {
+      id: "canada",
+      zh: "加拿大",
+      en: "Canada",
+      ports: [{ code: "CAVAN", zh: "温哥华", en: "Vancouver" }]
     },
     {
       id: "europe",
@@ -86,7 +171,7 @@
         { code: "JPTYO", zh: "东京", en: "Tokyo" }
       ]
     }
-  ];
+  ]);
 
   const DEFAULT_ADAPTERS = [
     {
@@ -153,6 +238,7 @@
 
   const state = {
     lang: getLang(),
+    corridor: "sea_us",
     backendBase: null,
     staticPorts: [],
     staticPortsMap: new Map(),
@@ -250,7 +336,7 @@
       return state.staticPortsMap.get(upper);
     }
     if (isOrigin) {
-      const hub = COASTAL_HUBS.find((h) => h.code === upper);
+      const hub = SEA_HUBS.concat(COASTAL_HUBS).find((h) => h.code === upper);
       if (hub) {
         return {
           unlocode: hub.code,
@@ -287,16 +373,27 @@
   }
 
   function queryStaticSchedules(origin, dest) {
-    const isAllChina = origin.unlocode === "CNALL";
-    const originSet = new Set([origin.unlocode]);
+    const oUpper = origin.unlocode.toUpperCase();
+    const isAllChina = oUpper === "CNALL";
+    const isAllSea = oUpper === "SEAALL";
+    const originSet = new Set([oUpper]);
     if (origin.schedule_group_code) originSet.add(origin.schedule_group_code);
     const destSet = new Set([dest.unlocode]);
     if (dest.schedule_group_code) destSet.add(dest.schedule_group_code);
 
     const rows = state.staticSchedules.filter((r) => {
-      const oMatch = isAllChina
-        ? r.origin_code.startsWith("CN") || r.origin_code === "HKHKG"
-        : originSet.has(r.origin_code);
+      let oMatch = false;
+      if (isAllChina) {
+        oMatch = r.origin_code.startsWith("CN") || r.origin_code === "HKHKG";
+      } else if (isAllSea) {
+        oMatch =
+          r.origin_code.startsWith("VN") ||
+          r.origin_code.startsWith("KH") ||
+          r.origin_code.startsWith("TH") ||
+          r.origin_code.startsWith("MY");
+      } else {
+        oMatch = originSet.has(r.origin_code);
+      }
       return oMatch && destSet.has(r.destination_code);
     });
 
@@ -304,30 +401,58 @@
     return rows;
   }
 
+  function syncCorridorTabUI() {
+    document.querySelectorAll(".sched-corridor-tab[data-corridor]").forEach((btn) => {
+      const active = btn.dataset.corridor === state.corridor;
+      btn.classList.toggle("is-active", active);
+      btn.setAttribute("aria-selected", active ? "true" : "false");
+    });
+  }
+
   function populatePortSelects(selectedOrigin, selectedDest) {
     const originSel = document.getElementById("sched-origin-select");
     const destSel = document.getElementById("sched-dest-select");
     const isZh = state.lang === "zh";
+    const isSeaUs = state.corridor === "sea_us";
+    const defaultOrigin = isSeaUs ? "SEAALL" : "CNALL";
 
     if (originSel) {
-      const targetOrigin = (selectedOrigin || originSel.value || (state.origin && state.origin.unlocode) || "CNALL").toUpperCase();
+      const targetOrigin = (selectedOrigin || originSel.value || (state.origin && state.origin.unlocode) || defaultOrigin).toUpperCase();
       originSel.innerHTML = "";
-      COASTAL_HUBS.forEach((hub) => {
-        const opt = document.createElement("option");
-        opt.value = hub.code;
-        opt.textContent = `${isZh ? hub.zh : hub.en} (${hub.code})`;
-        originSel.appendChild(opt);
-      });
-      if (COASTAL_HUBS.some((h) => h.code === targetOrigin)) {
-        originSel.value = targetOrigin;
+      let foundOrigin = false;
+
+      if (isSeaUs) {
+        SEA_HUB_GROUPS.forEach((grp) => {
+          const optgroup = document.createElement("optgroup");
+          optgroup.label = isZh ? grp.zh : grp.en;
+          grp.ports.forEach((hub) => {
+            const opt = document.createElement("option");
+            opt.value = hub.code;
+            opt.textContent = `${isZh ? hub.zh : hub.en} (${hub.code})`;
+            if (hub.code === targetOrigin) foundOrigin = true;
+            optgroup.appendChild(opt);
+          });
+          originSel.appendChild(optgroup);
+        });
+      } else {
+        COASTAL_HUBS.forEach((hub) => {
+          const opt = document.createElement("option");
+          opt.value = hub.code;
+          opt.textContent = `${isZh ? hub.zh : hub.en} (${hub.code})`;
+          if (hub.code === targetOrigin) foundOrigin = true;
+          originSel.appendChild(opt);
+        });
       }
+
+      originSel.value = foundOrigin ? targetOrigin : defaultOrigin;
     }
 
     if (destSel) {
       const targetDest = (selectedDest || destSel.value || (state.destination && state.destination.unlocode) || "USLAX").toUpperCase();
+      const destGroups = isSeaUs ? US_DEST_REGIONS : GLOBAL_DEST_REGIONS;
       destSel.innerHTML = "";
       let foundDest = false;
-      GLOBAL_DEST_REGIONS.forEach((reg) => {
+      destGroups.forEach((reg) => {
         const group = document.createElement("optgroup");
         group.label = isZh ? reg.zh : reg.en;
         reg.ports.forEach((port) => {
@@ -339,9 +464,7 @@
         });
         destSel.appendChild(group);
       });
-      if (foundDest) {
-        destSel.value = targetDest;
-      }
+      destSel.value = foundDest ? targetDest : "USLAX";
     }
   }
 
@@ -533,7 +656,13 @@
   function openInquiryForRoute(rec) {
     const originCode = state.origin ? state.origin.unlocode : "";
     let segment = "A类-福建出美";
-    if (originCode.startsWith("VN") || originCode.startsWith("KH")) {
+    if (
+      originCode === "SEAALL" ||
+      originCode.startsWith("VN") ||
+      originCode.startsWith("KH") ||
+      originCode.startsWith("TH") ||
+      originCode.startsWith("MY")
+    ) {
       segment = "B类-东南亚出美";
     }
 
@@ -1036,9 +1165,34 @@
     const destSel = document.getElementById("sched-dest-select");
 
     const params = new URLSearchParams(window.location.search);
-    const initOrigin = (params.get("origin") || "CNALL").toUpperCase();
+    const paramCorridor = (params.get("corridor") || "").toLowerCase();
+    const paramOrigin = (params.get("origin") || "").toUpperCase();
+    if (paramCorridor === "cn_global" || paramOrigin.startsWith("CN") || paramOrigin === "HKHKG") {
+      state.corridor = "cn_global";
+    } else {
+      state.corridor = "sea_us";
+    }
+    syncCorridorTabUI();
+
+    const defaultOrigin = state.corridor === "sea_us" ? "SEAALL" : "CNALL";
+    const initOrigin = paramOrigin || defaultOrigin;
     const initDest = (params.get("destination") || "USLAX").toUpperCase();
     populatePortSelects(initOrigin, initDest);
+
+    document.querySelectorAll(".sched-corridor-tab[data-corridor]").forEach((tabBtn) => {
+      tabBtn.addEventListener("click", async () => {
+        const nextCorridor = tabBtn.dataset.corridor === "cn_global" ? "cn_global" : "sea_us";
+        if (nextCorridor === state.corridor) return;
+        state.corridor = nextCorridor;
+        syncCorridorTabUI();
+        const defO = nextCorridor === "sea_us" ? "SEAALL" : "CNALL";
+        populatePortSelects(defO, "USLAX");
+        await fetchAndRenderRoute(
+          originSel ? originSel.value : defO,
+          destSel ? destSel.value : "USLAX"
+        );
+      });
+    });
 
     if (simpleForm && originSel && destSel) {
       simpleForm.addEventListener("submit", async (e) => {

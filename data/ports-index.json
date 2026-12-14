@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-13T17:08:47",
+  "generated_at": "2026-12-14T12:46:53",
   "source": "GitHub marchah/sea-ports + Tanrui SCM Bilingual Aliases",
-  "total_backend_ports": 1639,
-  "exported_ports": 342,
+  "total_backend_ports": 1642,
+  "exported_ports": 360,
   "ports": [
     {
       "unlocode": "AEJEA",
@@ -1108,23 +1108,46 @@
     {
       "unlocode": "KHKOS",
       "name_en": "Sihanoukville",
-      "name_zh": "西哈努克",
+      "name_zh": "西哈努克港(柬)",
       "country_code": "KH",
       "country_en": "Cambodia",
       "country_zh": "柬埔寨",
       "region": "东南亚",
       "aliases": [
         "KHKOS",
-        "西哈努克",
+        "西哈努克港(柬)",
         "Sihanoukville",
         "Kâmpóng Saôm",
         "西港",
         "西哈努克港",
-        "KOS"
+        "KOS",
+        "西哈努克"
       ],
       "coordinates": [
         103.52,
         10.6
+      ],
+      "schedule_group_code": ""
+    },
+    {
+      "unlocode": "KHPNH",
+      "name_en": "Phnom Penh",
+      "name_zh": "金边港(柬)",
+      "country_code": "KH",
+      "country_en": "Cambodia",
+      "country_zh": "柬埔寨",
+      "region": "东南亚",
+      "aliases": [
+        "KHPNH",
+        "金边港(柬)",
+        "Phnom Penh",
+        "金边",
+        "金边港",
+        "PNH"
+      ],
+      "coordinates": [
+        104.8921668,
+        11.5448729
       ],
       "schedule_group_code": ""
     },
@@ -1190,26 +1213,73 @@
       "schedule_group_code": ""
     },
     {
+      "unlocode": "MYPEN",
+      "name_en": "Penang",
+      "name_zh": "槟城港(马)",
+      "country_code": "MY",
+      "country_en": "Malaysia",
+      "country_zh": "马来西亚",
+      "region": "东南亚",
+      "aliases": [
+        "MYPEN",
+        "槟城港(马)",
+        "Penang",
+        "Penang (Georgetown)",
+        "槟城",
+        "槟城港",
+        "PEN"
+      ],
+      "coordinates": [
+        100.3233734,
+        5.4163033
+      ],
+      "schedule_group_code": ""
+    },
+    {
       "unlocode": "MYPKG",
       "name_en": "Port Klang",
-      "name_zh": "巴生港",
+      "name_zh": "巴生港(马)",
       "country_code": "MY",
       "country_en": "Malaysia",
       "country_zh": "马来西亚",
       "region": "东南亚",
       "aliases": [
         "MYPKG",
-        "巴生港",
+        "巴生港(马)",
         "Port Klang",
         "Port Klang (Pelabuhan Klang)",
         "巴生",
         "巴生西港",
         "巴生北港",
-        "PKG"
+        "PKG",
+        "巴生港"
       ],
       "coordinates": [
         101.4,
         3
+      ],
+      "schedule_group_code": ""
+    },
+    {
+      "unlocode": "MYTPP",
+      "name_en": "Tanjung Pelepas",
+      "name_zh": "丹戎帕拉帕斯港(马)",
+      "country_code": "MY",
+      "country_en": "Malaysia",
+      "country_zh": "马来西亚",
+      "region": "东南亚",
+      "aliases": [
+        "MYTPP",
+        "丹戎帕拉帕斯港(马)",
+        "Tanjung Pelepas",
+        "丹戎帕拉帕斯",
+        "丹戎帕拉帕斯港",
+        "PTP",
+        "TPP"
+      ],
+      "coordinates": [
+        103.55,
+        1.37
       ],
       "schedule_group_code": ""
     },
@@ -1385,6 +1455,28 @@
       "schedule_group_code": ""
     },
     {
+      "unlocode": "SEAALL",
+      "name_en": "All Southeast Asia (VN/KH/TH/MY)",
+      "name_zh": "东南亚全部口岸 (越/柬/泰/马)",
+      "country_code": "SE",
+      "country_en": "",
+      "country_zh": "东南亚",
+      "region": "越/柬/泰/马",
+      "aliases": [
+        "SEAALL",
+        "东南亚全部口岸 (越/柬/泰/马)",
+        "All Southeast Asia (VN/KH/TH/MY)",
+        "东南亚",
+        "东南亚全部口岸",
+        "越柬泰马",
+        "All Southeast Asia",
+        "SEA",
+        "Vietnam Cambodia Thailand Malaysia"
+      ],
+      "coordinates": [],
+      "schedule_group_code": ""
+    },
+    {
       "unlocode": "SGSIN",
       "name_en": "Singapore",
       "name_zh": "新加坡",
@@ -1406,21 +1498,45 @@
       "schedule_group_code": ""
     },
     {
+      "unlocode": "THBKK",
+      "name_en": "Bangkok Port",
+      "name_zh": "曼谷港(泰)",
+      "country_code": "TH",
+      "country_en": "Thailand",
+      "country_zh": "泰国",
+      "region": "东南亚",
+      "aliases": [
+        "THBKK",
+        "曼谷港(泰)",
+        "Bangkok Port",
+        "Bangkok",
+        "曼谷",
+        "曼谷港",
+        "BKK"
+      ],
+      "coordinates": [
+        100.52,
+        13.75
+      ],
+      "schedule_group_code": ""
+    },
+    {
       "unlocode": "THLCH",
       "name_en": "Laem Chabang",
-      "name_zh": "林查班",
+      "name_zh": "林查班港(泰)",
       "country_code": "TH",
       "country_en": "Thailand",
       "country_zh": "泰国",
       "region": "东南亚",
       "aliases": [
         "THLCH",
-        "林查班",
+        "林查班港(泰)",
         "Laem Chabang",
         "曼谷",
         "林查班港",
         "LCH",
-        "THBKK"
+        "THBKK",
+        "林查班"
       ],
       "coordinates": [
         100.88,
@@ -1472,19 +1588,41 @@
       "schedule_group_code": ""
     },
     {
+      "unlocode": "USATL",
+      "name_en": "Atlanta (IPI)",
+      "name_zh": "亚特兰大 (IPI)",
+      "country_code": "US",
+      "country_en": "United States",
+      "country_zh": "美国",
+      "region": "美中",
+      "aliases": [
+        "USATL",
+        "亚特兰大 (IPI)",
+        "Atlanta (IPI)",
+        "Atlanta",
+        "亚特兰大",
+        "ATL"
+      ],
+      "coordinates": [
+        -84.3879824,
+        33.7489954
+      ],
+      "schedule_group_code": ""
+    },
+    {
       "unlocode": "USBAL",
       "name_en": "Baltimore",
-      "name_zh": "巴尔的摩",
+      "name_zh": "巴尔的摩港",
       "country_code": "US",
       "country_en": "United States",
       "country_zh": "美国",
       "region": "美东",
       "aliases": [
         "USBAL",
-        "巴尔的摩",
+        "巴尔的摩港",
         "Baltimore",
         "BAL",
-        "巴尔的摩港"
+        "巴尔的摩"
       ],
       "coordinates": [
         -76.62,
@@ -1493,19 +1631,41 @@
       "schedule_group_code": ""
     },
     {
+      "unlocode": "USCHI",
+      "name_en": "Chicago (IPI)",
+      "name_zh": "芝加哥 (IPI)",
+      "country_code": "US",
+      "country_en": "United States",
+      "country_zh": "美国",
+      "region": "美中",
+      "aliases": [
+        "USCHI",
+        "芝加哥 (IPI)",
+        "Chicago (IPI)",
+        "Chicago",
+        "芝加哥",
+        "CHI"
+      ],
+      "coordinates": [
+        -87.6297982,
+        41.8781136
+      ],
+      "schedule_group_code": ""
+    },
+    {
       "unlocode": "USCHS",
       "name_en": "Charleston",
-      "name_zh": "查尔斯顿",
+      "name_zh": "查尔斯顿港",
       "country_code": "US",
       "country_en": "United States",
       "country_zh": "美国",
       "region": "美东",
       "aliases": [
         "USCHS",
-        "查尔斯顿",
+        "查尔斯顿港",
         "Charleston",
         "CHS",
-        "查尔斯顿港"
+        "查尔斯顿"
       ],
       "coordinates": [
         -79.93105120000001,
@@ -1514,20 +1674,85 @@
       "schedule_group_code": ""
     },
     {
-      "unlocode": "USHOU",
-      "name_en": "Houston",
-      "name_zh": "休斯敦",
+      "unlocode": "USCMH",
+      "name_en": "Columbus (IPI)",
+      "name_zh": "哥伦布 (IPI)",
       "country_code": "US",
       "country_en": "United States",
       "country_zh": "美国",
-      "region": "美湾",
+      "region": "美中",
+      "aliases": [
+        "USCMH",
+        "哥伦布 (IPI)",
+        "Columbus (IPI)",
+        "Columbus",
+        "哥伦布",
+        "CMH"
+      ],
+      "coordinates": [
+        -82.99879419999999,
+        39.9611755
+      ],
+      "schedule_group_code": ""
+    },
+    {
+      "unlocode": "USDFW",
+      "name_en": "Dallas / Fort Worth (IPI)",
+      "name_zh": "达拉斯/沃斯堡 (IPI)",
+      "country_code": "US",
+      "country_en": "",
+      "country_zh": "美国",
+      "region": "美中",
+      "aliases": [
+        "USDFW",
+        "达拉斯/沃斯堡 (IPI)",
+        "Dallas / Fort Worth (IPI)",
+        "达拉斯",
+        "沃斯堡",
+        "达拉斯/沃斯堡",
+        "Dallas",
+        "Fort Worth",
+        "DFW"
+      ],
+      "coordinates": [],
+      "schedule_group_code": ""
+    },
+    {
+      "unlocode": "USDTT",
+      "name_en": "Detroit (IPI)",
+      "name_zh": "底特律 (IPI)",
+      "country_code": "US",
+      "country_en": "",
+      "country_zh": "美国",
+      "region": "美中",
+      "aliases": [
+        "USDTT",
+        "底特律 (IPI)",
+        "Detroit (IPI)",
+        "底特律",
+        "Detroit",
+        "DTT",
+        "DET"
+      ],
+      "coordinates": [],
+      "schedule_group_code": ""
+    },
+    {
+      "unlocode": "USHOU",
+      "name_en": "Houston",
+      "name_zh": "休斯顿港",
+      "country_code": "US",
+      "country_en": "United States",
+      "country_zh": "美国",
+      "region": "美东",
       "aliases": [
         "USHOU",
-        "休斯敦",
+        "休斯顿港",
         "Houston",
         "休斯顿",
         "HOU",
-        "休斯敦港"
+        "休斯敦港",
+        "休斯敦"
       ],
       "coordinates": [
         -95.35,
@@ -1536,22 +1761,65 @@
       "schedule_group_code": ""
     },
     {
+      "unlocode": "USIND",
+      "name_en": "Indianapolis (IPI)",
+      "name_zh": "印第安纳波利斯 (IPI)",
+      "country_code": "US",
+      "country_en": "United States",
+      "country_zh": "美国",
+      "region": "美中",
+      "aliases": [
+        "USIND",
+        "印第安纳波利斯 (IPI)",
+        "Indianapolis (IPI)",
+        "Indianapolis",
+        "印第安纳波利斯",
+        "IND"
+      ],
+      "coordinates": [
+        -86.15,
+        39.77
+      ],
+      "schedule_group_code": ""
+    },
+    {
+      "unlocode": "USJAX",
+      "name_en": "Jacksonville",
+      "name_zh": "杰克逊维尔港",
+      "country_code": "US",
+      "country_en": "United States",
+      "country_zh": "美国",
+      "region": "美东",
+      "aliases": [
+        "USJAX",
+        "杰克逊维尔港",
+        "Jacksonville",
+        "杰克逊维尔",
+        "JAX"
+      ],
+      "coordinates": [
+        -81.65565099999999,
+        30.3321838
+      ],
+      "schedule_group_code": ""
+    },
+    {
       "unlocode": "USLAX",
       "name_en": "Los Angeles",
-      "name_zh": "洛杉矶",
+      "name_zh": "洛杉矶港",
       "country_code": "US",
       "country_en": "United States",
       "country_zh": "美国",
       "region": "美西",
       "aliases": [
         "USLAX",
-        "洛杉矶",
+        "洛杉矶港",
         "Los Angeles",
         "LA",
         "L.A.",
         "LAX",
         "美西洛杉矶",
-        "洛杉矶港"
+        "洛杉矶"
       ],
       "coordinates": [
         -118.2436849,
@@ -1562,17 +1830,18 @@
     {
       "unlocode": "USLGB",
       "name_en": "Long Beach",
-      "name_zh": "长滩",
+      "name_zh": "长滩港",
       "country_code": "US",
       "country_en": "United States",
       "country_zh": "美国",
       "region": "美西",
       "aliases": [
         "USLGB",
-        "长滩",
+        "长滩港",
         "Long Beach",
         "LGB",
-        "长滩港",
+        "长滩",
+        "LB",
         "Los Angeles",
         "LAX"
       ],
@@ -1583,19 +1852,41 @@
       "schedule_group_code": ""
     },
     {
+      "unlocode": "USMEM",
+      "name_en": "Memphis (IPI)",
+      "name_zh": "孟菲斯 (IPI)",
+      "country_code": "US",
+      "country_en": "United States",
+      "country_zh": "美国",
+      "region": "美中",
+      "aliases": [
+        "USMEM",
+        "孟菲斯 (IPI)",
+        "Memphis (IPI)",
+        "Memphis",
+        "孟菲斯",
+        "MEM"
+      ],
+      "coordinates": [
+        -90.0489801,
+        35.1495343
+      ],
+      "schedule_group_code": ""
+    },
+    {
       "unlocode": "USMIA",
       "name_en": "Miami",
-      "name_zh": "迈阿密",
+      "name_zh": "迈阿密港",
       "country_code": "US",
       "country_en": "United States",
       "country_zh": "美国",
       "region": "美东",
       "aliases": [
         "USMIA",
-        "迈阿密",
+        "迈阿密港",
         "Miami",
         "MIA",
-        "迈阿密港"
+        "迈阿密"
       ],
       "coordinates": [
         -80.1917902,
@@ -1604,23 +1895,73 @@
       "schedule_group_code": ""
     },
     {
+      "unlocode": "USMKC",
+      "name_en": "Kansas City (IPI)",
+      "name_zh": "堪萨斯城 (IPI)",
+      "country_code": "US",
+      "country_en": "United States",
+      "country_zh": "美国",
+      "region": "美中",
+      "aliases": [
+        "USMKC",
+        "堪萨斯城 (IPI)",
+        "Kansas City (IPI)",
+        "Kansas City",
+        "堪萨斯城",
+        "堪萨斯",
+        "MKC"
+      ],
+      "coordinates": [
+        -94.57,
+        39.1
+      ],
+      "schedule_group_code": ""
+    },
+    {
+      "unlocode": "USMSP",
+      "name_en": "Minneapolis (IPI)",
+      "name_zh": "明尼阿波利斯 (IPI)",
+      "country_code": "US",
+      "country_en": "United States",
+      "country_zh": "美国",
+      "region": "美中",
+      "aliases": [
+        "USMSP",
+        "明尼阿波利斯 (IPI)",
+        "Minneapolis (IPI)",
+        "Minneapolis/St Paul Apt",
+        "明尼阿波利斯",
+        "Minneapolis",
+        "MSP"
+      ],
+      "coordinates": [
+        -93.2,
+        44.88
+      ],
+      "schedule_group_code": ""
+    },
+    {
       "unlocode": "USNYC",
-      "name_en": "New York",
-      "name_zh": "纽约",
+      "name_en": "New York / New Jersey",
+      "name_zh": "纽约/新泽西港",
       "country_code": "US",
       "country_en": "United States",
       "country_zh": "美国",
       "region": "美东",
       "aliases": [
         "USNYC",
-        "纽约",
+        "纽约/新泽西港",
+        "New York / New Jersey",
         "New York",
         "纽约新泽西",
         "新泽西",
         "NYC",
         "Newark",
         "New York/New Jersey",
-        "NY/NJ"
+        "NY/NJ",
+        "纽约",
+        "纽约港",
+        "USNEW"
       ],
       "coordinates": [
         -74,
@@ -1631,19 +1972,20 @@
     {
       "unlocode": "USOAK",
       "name_en": "Oakland",
-      "name_zh": "奥克兰(美国)",
+      "name_zh": "奥克兰港",
       "country_code": "US",
       "country_en": "United States",
       "country_zh": "美国",
       "region": "美西",
       "aliases": [
         "USOAK",
-        "奥克兰(美国)",
+        "奥克兰港",
         "Oakland",
         "奥克兰",
         "美国奥克兰",
         "OAK",
-        "Oakland CA"
+        "Oakland CA",
+        "奥克兰(美国)"
       ],
       "coordinates": [
         -122.2711137,
@@ -1654,17 +1996,17 @@
     {
       "unlocode": "USORF",
       "name_en": "Norfolk",
-      "name_zh": "诺福克",
+      "name_zh": "诺福克港",
       "country_code": "US",
       "country_en": "United States",
       "country_zh": "美国",
       "region": "美东",
       "aliases": [
         "USORF",
-        "诺福克",
+        "诺福克港",
         "Norfolk",
         "ORF",
-        "诺福克港"
+        "诺福克"
       ],
       "coordinates": [
         -76.28587259999999,
@@ -1673,19 +2015,40 @@
       "schedule_group_code": ""
     },
     {
+      "unlocode": "USPEF",
+      "name_en": "Port Everglades",
+      "name_zh": "埃弗格雷斯港",
+      "country_code": "US",
+      "country_en": "United States",
+      "country_zh": "美国",
+      "region": "美东",
+      "aliases": [
+        "USPEF",
+        "埃弗格雷斯港",
+        "Port Everglades",
+        "埃弗格雷斯",
+        "PEF"
+      ],
+      "coordinates": [
+        -80.13,
+        26.1
+      ],
+      "schedule_group_code": ""
+    },
+    {
       "unlocode": "USSAV",
       "name_en": "Savannah",
-      "name_zh": "萨凡纳",
+      "name_zh": "萨凡纳港",
       "country_code": "US",
       "country_en": "United States",
       "country_zh": "美国",
       "region": "美东",
       "aliases": [
         "USSAV",
-        "萨凡纳",
+        "萨凡纳港",
         "Savannah",
         "SAV",
-        "萨凡纳港"
+        "萨凡纳"
       ],
       "coordinates": [
         -81.09983419999999,
@@ -1696,17 +2059,17 @@
     {
       "unlocode": "USSEA",
       "name_en": "Seattle",
-      "name_zh": "西雅图",
+      "name_zh": "西雅图港",
       "country_code": "US",
       "country_en": "United States",
       "country_zh": "美国",
       "region": "美西",
       "aliases": [
         "USSEA",
-        "西雅图",
+        "西雅图港",
         "Seattle",
         "SEA",
-        "西雅图港",
+        "西雅图",
         "Tacoma"
       ],
       "coordinates": [
@@ -1716,19 +2079,42 @@
       "schedule_group_code": ""
     },
     {
+      "unlocode": "USSTL",
+      "name_en": "St. Louis (IPI)",
+      "name_zh": "圣路易斯 (IPI)",
+      "country_code": "US",
+      "country_en": "United States",
+      "country_zh": "美国",
+      "region": "美中",
+      "aliases": [
+        "USSTL",
+        "圣路易斯 (IPI)",
+        "St. Louis (IPI)",
+        "Saint Louis",
+        "圣路易斯",
+        "St. Louis",
+        "STL"
+      ],
+      "coordinates": [
+        -90.19940419999999,
+        38.6270025
+      ],
+      "schedule_group_code": ""
+    },
+    {
       "unlocode": "USTIW",
       "name_en": "Tacoma",
-      "name_zh": "塔科马",
+      "name_zh": "塔科马港",
       "country_code": "US",
       "country_en": "United States",
       "country_zh": "美国",
       "region": "美西",
       "aliases": [
         "USTIW",
-        "塔科马",
+        "塔科马港",
         "Tacoma",
         "TIW",
-        "塔科马港",
+        "塔科马",
         "Seattle"
       ],
       "coordinates": [
@@ -1738,20 +2124,43 @@
       "schedule_group_code": ""
     },
     {
+      "unlocode": "VNDAD",
+      "name_en": "Da Nang",
+      "name_zh": "岘港(越)",
+      "country_code": "VN",
+      "country_en": "Viet Nam",
+      "country_zh": "越南",
+      "region": "东南亚",
+      "aliases": [
+        "VNDAD",
+        "岘港(越)",
+        "Da Nang",
+        "岘港",
+        "Danang",
+        "DAD"
+      ],
+      "coordinates": [
+        108.2021667,
+        16.0544068
+      ],
+      "schedule_group_code": ""
+    },
+    {
       "unlocode": "VNHPH",
       "name_en": "Hai Phong",
-      "name_zh": "海防",
+      "name_zh": "海防港(越)",
       "country_code": "VN",
       "country_en": "Viet Nam",
       "country_zh": "越南",
       "region": "东南亚",
       "aliases": [
         "VNHPH",
-        "海防",
+        "海防港(越)",
         "Hai Phong",
         "Haiphong",
         "海防港",
-        "HPH"
+        "HPH",
+        "海防"
       ],
       "coordinates": [
         106.6880841,
@@ -1761,21 +2170,29 @@
     },
     {
       "unlocode": "VNSGN",
-      "name_en": "Ho Chi Minh City",
-      "name_zh": "胡志明",
+      "name_en": "Ho Chi Minh / Cat Lai",
+      "name_zh": "胡志明港(越)",
       "country_code": "VN",
       "country_en": "Viet Nam",
       "country_zh": "越南",
       "region": "东南亚",
       "aliases": [
         "VNSGN",
-        "胡志明",
+        "胡志明港(越)",
+        "Ho Chi Minh / Cat Lai",
         "Ho Chi Minh City",
         "胡志明市",
         "卡莱",
         "Cat Lai",
         "SGN",
-        "Saigon"
+        "Saigon",
+        "胡志明",
+        "胡志明港",
+        "卡莱港",
+        "盖梅港",
+        "Ho Chi Minh",
+        "Cai Mep",
+        "VNCMT"
       ],
       "coordinates": [
         106.67,
@@ -3845,24 +4262,6 @@
       "schedule_group_code": ""
     },
     {
-      "unlocode": "USATL",
-      "name_en": "Atlanta",
-      "name_zh": "Atlanta",
-      "country_code": "US",
-      "country_en": "United States",
-      "country_zh": "美国",
-      "region": "Georgia",
-      "aliases": [
-        "USATL",
-        "Atlanta"
-      ],
-      "coordinates": [
-        -84.3879824,
-        33.7489954
-      ],
-      "schedule_group_code": ""
-    },
-    {
       "unlocode": "USBCC",
       "name_en": "Bear Creek",
       "name_zh": "Bear Creek",
@@ -3989,24 +4388,6 @@
       "schedule_group_code": ""
     },
     {
-      "unlocode": "USCHI",
-      "name_en": "Chicago",
-      "name_zh": "Chicago",
-      "country_code": "US",
-      "country_en": "United States",
-      "country_zh": "美国",
-      "region": "Illinois",
-      "aliases": [
-        "USCHI",
-        "Chicago"
-      ],
-      "coordinates": [
-        -87.6297982,
-        41.8781136
-      ],
-      "schedule_group_code": ""
-    },
-    {
       "unlocode": "USCLE",
       "name_en": "Cleveland",
       "name_zh": "Cleveland",
@@ -4057,24 +4438,6 @@
       "coordinates": [
         -80.8431267,
         35.2270869
-      ],
-      "schedule_group_code": ""
-    },
-    {
-      "unlocode": "USCMH",
-      "name_en": "Columbus",
-      "name_zh": "Columbus",
-      "country_code": "US",
-      "country_en": "United States",
-      "country_zh": "美国",
-      "region": "Ohio",
-      "aliases": [
-        "USCMH",
-        "Columbus"
-      ],
-      "coordinates": [
-        -82.99879419999999,
-        39.9611755
       ],
       "schedule_group_code": ""
     },
@@ -4529,24 +4892,6 @@
       "schedule_group_code": ""
     },
     {
-      "unlocode": "USIND",
-      "name_en": "Indianapolis",
-      "name_zh": "Indianapolis",
-      "country_code": "US",
-      "country_en": "United States",
-      "country_zh": "美国",
-      "region": "Indiana",
-      "aliases": [
-        "USIND",
-        "Indianapolis"
-      ],
-      "coordinates": [
-        -86.15,
-        39.77
-      ],
-      "schedule_group_code": ""
-    },
-    {
       "unlocode": "USJ3C",
       "name_en": "Jacksonville",
       "name_zh": "Jacksonville",
@@ -4561,24 +4906,6 @@
       "coordinates": [
         -122.9669865,
         42.31345839999999
-      ],
-      "schedule_group_code": ""
-    },
-    {
-      "unlocode": "USJAX",
-      "name_en": "Jacksonville",
-      "name_zh": "Jacksonville",
-      "country_code": "US",
-      "country_en": "United States",
-      "country_zh": "美国",
-      "region": "Florida",
-      "aliases": [
-        "USJAX",
-        "Jacksonville"
-      ],
-      "coordinates": [
-        -81.65565099999999,
-        30.3321838
       ],
       "schedule_group_code": ""
     },
@@ -4691,24 +5018,6 @@
       "schedule_group_code": ""
     },
     {
-      "unlocode": "USMEM",
-      "name_en": "Memphis",
-      "name_zh": "Memphis",
-      "country_code": "US",
-      "country_en": "United States",
-      "country_zh": "美国",
-      "region": "Tennessee",
-      "aliases": [
-        "USMEM",
-        "Memphis"
-      ],
-      "coordinates": [
-        -90.0489801,
-        35.1495343
-      ],
-      "schedule_group_code": ""
-    },
-    {
       "unlocode": "USMES",
       "name_en": "Minneapolis",
       "name_zh": "Minneapolis",
@@ -4723,24 +5032,6 @@
       "coordinates": [
         -93.2650108,
         44.977753
-      ],
-      "schedule_group_code": ""
-    },
-    {
-      "unlocode": "USMKC",
-      "name_en": "Kansas City",
-      "name_zh": "Kansas City",
-      "country_code": "US",
-      "country_en": "United States",
-      "country_zh": "美国",
-      "region": "Missouri",
-      "aliases": [
-        "USMKC",
-        "Kansas City"
-      ],
-      "coordinates": [
-        -94.57,
-        39.1
       ],
       "schedule_group_code": ""
     },
@@ -4795,24 +5086,6 @@
       "coordinates": [
         -76.7260436,
         34.7229391
-      ],
-      "schedule_group_code": ""
-    },
-    {
-      "unlocode": "USMSP",
-      "name_en": "Minneapolis/St Paul Apt",
-      "name_zh": "Minneapolis/St Paul Apt",
-      "country_code": "US",
-      "country_en": "United States",
-      "country_zh": "美国",
-      "region": "Minnesota",
-      "aliases": [
-        "USMSP",
-        "Minneapolis/St Paul Apt"
-      ],
-      "coordinates": [
-        -93.2,
-        44.88
       ],
       "schedule_group_code": ""
     },
@@ -5084,24 +5357,6 @@
       "coordinates": [
         -74.97,
         39.3
-      ],
-      "schedule_group_code": ""
-    },
-    {
-      "unlocode": "USPEF",
-      "name_en": "Port Everglades",
-      "name_zh": "Port Everglades",
-      "country_code": "US",
-      "country_en": "United States",
-      "country_zh": "美国",
-      "region": "Florida",
-      "aliases": [
-        "USPEF",
-        "Port Everglades"
-      ],
-      "coordinates": [
-        -80.13,
-        26.1
       ],
       "schedule_group_code": ""
     },
@@ -5588,24 +5843,6 @@
       "coordinates": [
         -81.49148939999999,
         31.1499528
-      ],
-      "schedule_group_code": ""
-    },
-    {
-      "unlocode": "USSTL",
-      "name_en": "Saint Louis",
-      "name_zh": "Saint Louis",
-      "country_code": "US",
-      "country_en": "United States",
-      "country_zh": "美国",
-      "region": "Missouri",
-      "aliases": [
-        "USSTL",
-        "Saint Louis"
-      ],
-      "coordinates": [
-        -90.19940419999999,
-        38.6270025
       ],
       "schedule_group_code": ""
     },
@@ -6546,6 +6783,186 @@
       "coordinates": [
         6.8354937,
         53.4385887
+      ],
+      "schedule_group_code": ""
+    },
+    {
+      "unlocode": "NLGRQ",
+      "name_en": "Groningen",
+      "name_zh": "Groningen",
+      "country_code": "NL",
+      "country_en": "Netherlands",
+      "country_zh": "荷兰",
+      "region": "Groningen",
+      "aliases": [
+        "NLGRQ",
+        "Groningen"
+      ],
+      "coordinates": [
+        6.566501799999999,
+        53.2193835
+      ],
+      "schedule_group_code": ""
+    },
+    {
+      "unlocode": "NLHVH",
+      "name_en": "Hoek van Holland",
+      "name_zh": "Hoek van Holland",
+      "country_code": "NL",
+      "country_en": "Netherlands",
+      "country_zh": "荷兰",
+      "region": "South Holland",
+      "aliases": [
+        "NLHVH",
+        "Hoek van Holland"
+      ],
+      "coordinates": [
+        4.1341847,
+        51.9806322
+      ],
+      "schedule_group_code": ""
+    },
+    {
+      "unlocode": "NLIJM",
+      "name_en": "IJmuiden/Velsen",
+      "name_zh": "IJmuiden/Velsen",
+      "country_code": "NL",
+      "country_en": "Netherlands",
+      "country_zh": "荷兰",
+      "region": "North Holland",
+      "aliases": [
+        "NLIJM",
+        "IJmuiden/Velsen"
+      ],
+      "coordinates": [
+        4.6,
+        52.47
+      ],
+      "schedule_group_code": ""
+    },
+    {
+      "unlocode": "NLMOE",
+      "name_en": "Moerdijk",
+      "name_zh": "Moerdijk",
+      "country_code": "NL",
+      "country_en": "Netherlands",
+      "country_zh": "荷兰",
+      "region": "Noord-Brabant",
+      "aliases": [
+        "NLMOE",
+        "Moerdijk"
+      ],
+      "coordinates": [
+        4.6273499,
+        51.70181669999999
+      ],
+      "schedule_group_code": ""
+    },
+    {
+      "unlocode": "NLTNZ",
+      "name_en": "Terneuzen",
+      "name_zh": "Terneuzen",
+      "country_code": "NL",
+      "country_en": "Netherlands",
+      "country_zh": "荷兰",
+      "region": "Zeeland",
+      "aliases": [
+        "NLTNZ",
+        "Terneuzen"
+      ],
+      "coordinates": [
+        3.8324265,
+        51.3322854
+      ],
+      "schedule_group_code": ""
+    },
+    {
+      "unlocode": "NLVEL",
+      "name_en": "Velsen",
+      "name_zh": "Velsen",
+      "country_code": "NL",
+      "country_en": "Netherlands",
+      "country_zh": "荷兰",
+      "region": "North Holland",
+      "aliases": [
+        "NLVEL",
+        "Velsen"
+      ],
+      "coordinates": [
+        4.630587,
+        52.4520591
+      ],
+      "schedule_group_code": ""
+    },
+    {
+      "unlocode": "NLVLA",
+      "name_en": "Vlaardingen",
+      "name_zh": "Vlaardingen",
+      "country_code": "NL",
+      "country_en": "Netherlands",
+      "country_zh": "荷兰",
+      "region": "Zuid-Holland",
+      "aliases": [
+        "NLVLA",
+        "Vlaardingen"
+      ],
+      "coordinates": [
+        4.3494366,
+        51.9120668
+      ],
+      "schedule_group_code": ""
+    },
+    {
+      "unlocode": "NLVLI",
+      "name_en": "Vlissingen",
+      "name_zh": "Vlissingen",
+      "country_code": "NL",
+      "country_en": "Netherlands",
+      "country_zh": "荷兰",
+      "region": "Zeeland",
+      "aliases": [
+        "NLVLI",
+        "Vlissingen"
+      ],
+      "coordinates": [
+        3.5709125,
+        51.4536672
+      ],
+      "schedule_group_code": ""
+    },
+    {
+      "unlocode": "NLZAA",
+      "name_en": "Zaandam",
+      "name_zh": "Zaandam",
+      "country_code": "NL",
+      "country_en": "Netherlands",
+      "country_zh": "荷兰",
+      "region": "North Holland",
+      "aliases": [
+        "NLZAA",
+        "Zaandam"
+      ],
+      "coordinates": [
+        4.8291992,
+        52.4420399
+      ],
+      "schedule_group_code": ""
+    },
+    {
+      "unlocode": "NLZEW",
+      "name_en": "Zeewolde",
+      "name_zh": "Zeewolde",
+      "country_code": "NL",
+      "country_en": "Netherlands",
+      "country_zh": "荷兰",
+      "region": "Flevoland",
+      "aliases": [
+        "NLZEW",
+        "Zeewolde"
+      ],
+      "coordinates": [
+        5.55,
+        52.35
       ],
       "schedule_group_code": ""
     }

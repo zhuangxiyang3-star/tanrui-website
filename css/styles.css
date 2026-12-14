@@ -2669,6 +2669,38 @@ textarea {
   border-radius: 4px;
 }
 
+.sched-corridor-tabs {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.sched-corridor-tab {
+  padding: 9px 18px;
+  border-radius: 999px;
+  border: 1px solid var(--border-color);
+  background: var(--surface-white);
+  color: var(--navy-900);
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all var(--transition);
+  box-shadow: var(--shadow-sm);
+}
+
+.sched-corridor-tab:hover {
+  border-color: var(--brand-orange);
+  color: var(--brand-orange);
+}
+
+.sched-corridor-tab.is-active {
+  background: var(--navy-900);
+  color: #ffffff;
+  border-color: var(--navy-900);
+  box-shadow: 0 6px 16px rgba(11, 29, 51, 0.16);
+}
+
 .sched-simple-card {
   background: var(--surface-white);
   border: 1px solid var(--border-color);
@@ -3176,7 +3208,39 @@ textarea {
 }
 
 @media (max-width: 680px) {
-  .sched-simple-card {
+  .sched-corridor-tabs {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.sched-corridor-tab {
+  padding: 9px 18px;
+  border-radius: 999px;
+  border: 1px solid var(--border-color);
+  background: var(--surface-white);
+  color: var(--navy-900);
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all var(--transition);
+  box-shadow: var(--shadow-sm);
+}
+
+.sched-corridor-tab:hover {
+  border-color: var(--brand-orange);
+  color: var(--brand-orange);
+}
+
+.sched-corridor-tab.is-active {
+  background: var(--navy-900);
+  color: #ffffff;
+  border-color: var(--navy-900);
+  box-shadow: 0 6px 16px rgba(11, 29, 51, 0.16);
+}
+
+.sched-simple-card {
     grid-template-columns: 1fr;
     gap: 12px;
     padding: 16px;

@@ -380,8 +380,10 @@
 
       // Schedules Page (schedules.html)
       "sched.bannerKicker": "GLOBAL SAILING SCHEDULES",
-      "sched.bannerTitle": "中国沿海口岸 → 全球港口船期查询",
-      "sched.bannerDesc": "选择中国沿海起运港与全球目的港，点击「确定」即可查看全船东开船船期、航程与截关时间。",
+      "sched.bannerTitle": "东南亚（越/柬/泰/马）→ 美国 & 中国 → 全球船期查询",
+      "sched.bannerDesc": "支持东南亚（越南/柬埔寨/泰国/马来西亚）直发美国全境，以及中国沿海口岸发往全球港口的船期查询，选择起运港与目的港后点击「确定」即可查看。",
+      "sched.tabSeaUs": "东南亚（越/柬/泰/马）→ 美国",
+      "sched.tabCnGlobal": "中国沿海 → 全球港口",
       "sched.simpleOriginLabel": "起运港",
       "sched.simpleDestLabel": "目的港",
       "sched.confirmBtn": "确定",
@@ -812,8 +814,10 @@
 
       // Schedules Page (schedules.html)
       "sched.bannerKicker": "GLOBAL SAILING SCHEDULES",
-      "sched.bannerTitle": "China Coastal to Global Sailing Schedules",
-      "sched.bannerDesc": "Select a China coastal origin port and a global destination port, then click Confirm to view carrier sailings, transit times, and cutoffs.",
+      "sched.bannerTitle": "SEA (VN/KH/TH/MY) → U.S. & China → Global Schedules",
+      "sched.bannerDesc": "Query multi-carrier sailing schedules from Southeast Asia (Vietnam, Cambodia, Thailand, Malaysia) to all 24 U.S. West, Midwest IPI & East/Gulf gateways, plus China coastal ports worldwide.",
+      "sched.tabSeaUs": "Southeast Asia (VN/KH/TH/MY) → U.S.",
+      "sched.tabCnGlobal": "China Coastal → Global",
       "sched.simpleOriginLabel": "Origin Port",
       "sched.simpleDestLabel": "Destination Port",
       "sched.confirmBtn": "Confirm",
