@@ -169,13 +169,18 @@
           <a href="index.html" class="btn btn-outline btn-sm" data-i18n="common.backHomeShort">← 返回主界面</a>
         </div>
         <div class="kicker" data-i18n="sched.bannerKicker">GLOBAL SAILING SCHEDULES</div>
-        <h1 data-i18n="sched.bannerTitle">中国沿海口岸 → 全球港口船期查询</h1>
-        <p data-i18n="sched.bannerDesc">选择中国沿海起运港与全球目的港，点击「确定」即可查看全船东开船船期、航程与截关时间。</p>
+        <h1 data-i18n="sched.bannerTitle">东南亚（越/柬/泰/马）→ 美国 &amp; 中国 → 全球船期查询</h1>
+        <p data-i18n="sched.bannerDesc">支持东南亚（越南/柬埔寨/泰国/马来西亚）直发美国全境，以及中国沿海口岸发往全球港口的船期查询，选择起运港与目的港后点击「确定」即可查看。</p>
       </div>
     </section>
 
     <section id="schedule-workspace" class="section section-slate">
       <div class="container">
+        <div class="sched-corridor-tabs" role="tablist" aria-label="Schedule Corridor">
+          <button type="button" class="sched-corridor-tab is-active" data-corridor="sea_us" role="tab" aria-selected="true" data-i18n="sched.tabSeaUs">东南亚（越/柬/泰/马）→ 美国</button>
+          <button type="button" class="sched-corridor-tab" data-corridor="cn_global" role="tab" aria-selected="false" data-i18n="sched.tabCnGlobal">中国沿海 → 全球港口</button>
+        </div>
+
         <form id="sched-simple-form" class="sched-simple-card" aria-label="Schedule Port Selector">
           <div class="sched-simple-field">
             <label for="sched-origin-select" data-i18n="sched.simpleOriginLabel">起运港</label>
@@ -194,7 +199,7 @@
         <div class="sched-panel sched-timetable-panel">
           <div class="sched-route-banner">
             <div>
-              <h2 id="sched-route-title" class="sched-route-title">中国全沿海 (12港) (CNALL) → 洛杉矶 (USLAX)</h2>
+              <h2 id="sched-route-title" class="sched-route-title">东南亚全部口岸 (越/柬/泰/马) (SEAALL) → 洛杉矶港 (USLAX)</h2>
               <p id="sched-route-sub" class="sched-route-sub">--</p>
             </div>
             <button type="button" id="sched-export-csv" class="btn btn-outline btn-sm" data-i18n="sched.exportCsv">导出船期 CSV</button>
