@@ -28,7 +28,7 @@
     landline: "+86 592 5668928",
     phone: "+86 13806063623",
     mainEmail: "anna@tanruiscm.com",
-    salesEmail: "sale@tanruiscm.com",
+    salesEmail: "sales@tanruiscm.com",
     email: "anna@tanruiscm.com",
     wechat: "+86 13806063623",
     whatsapp: "+852 44266895",

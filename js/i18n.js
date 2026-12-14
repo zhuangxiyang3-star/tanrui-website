@@ -3,7 +3,7 @@
  * ====================================================
  * 全局合规口径：
  * 1. 品牌主体：坦锐供应链（Tanrui SCM）
- * 2. 团队口径：自有美国关务团队（in-house U.S. customs team）
+ * 2. 团队口径：自有美国团队 + 持牌报关行协作（U.S. team and licensed U.S. customs broker）
  * 3. 核心业务：美国进口 IOR 合规架构 + DDP 门到门合规清关 + 2027年1月5日外国 IOR 新规 + CBP 查验风险防控
  */
 (function (global) {
@@ -11,7 +11,7 @@
 
   const I18N = {
     zh: {
-      "meta.title": "坦锐供应链（Tanrui SCM）| 自有美国关务团队 · 美国 IOR 合规架构与 DDP 门到门清关",
+      "meta.title": "坦锐供应链（Tanrui SCM）| 自有美国团队 + 持牌报关行协作 · 美国 IOR 合规架构与 DDP 门到门清关",
       "meta.solutionsTitle": "合规解决方案与 DDP 全链路 | 坦锐供应链（Tanrui SCM）",
       "meta.toolsTitle": "2027 IOR 风险自测与合规问答 | 坦锐供应链（Tanrui SCM）",
       "meta.schedulesTitle": "中国到全球口岸船期查询 | 坦锐供应链（Tanrui SCM）",
@@ -50,7 +50,7 @@
       "nav.dd.checklist": "2027 IOR 自查清单 (PDF)",
       "nav.dd.checklistDesc": "15 项发运前核心核对要点，支持打印导出",
       "nav.dd.principles": "合规准则与底线",
-      "nav.dd.principlesDesc": "自有美国关务团队直管与阳光证据链标准",
+      "nav.dd.principlesDesc": "自有美国团队 + 持牌报关行协作管控与阳光证据链标准",
       "nav.dd.faq": "常见问题 FAQ",
       "nav.dd.faqDesc": "FOB 转 DDP、查验应对与新规准备周期",
 
@@ -62,9 +62,9 @@
       "nav.dd.whatsappDesc": "+852 44266895 · 美线及东南亚即时沟通",
 
       // 清爽首页全球地图 Hero
-      "hero.eyebrow": "自有美国关务团队 · 专注美线 IOR & DDP 合规交付",
+      "hero.eyebrow": "自有美国团队 + 持牌报关行协作 · 专注美线 IOR & DDP 合规交付",
       "hero.title": "连接中国与东南亚制造<br>合规直达美国市场",
-      "hero.subtitle": "依托自有美国关务团队，坦锐供应链（Tanrui SCM）围绕 2027 年 1 月 5 日外国 IOR 新规，为出口企业提供美国进口 IOR 合规架构与 DDP（Delivered Duty Paid）门到门全链路清关交付。",
+      "hero.subtitle": "依托自有美国团队 + 持牌报关行协作，坦锐供应链（Tanrui SCM）围绕 2027 年 1 月 5 日外国 IOR 新规，为出口企业提供美国进口 IOR 合规架构与 DDP（Delivered Duty Paid）门到门全链路清关交付。",
       "hero.ctaPrimary": "探索三大航线方案",
       "hero.ctaSecondary": "1 分钟 IOR 风险自测",
       "hero.panelTag": "U.S. CBP COMPLIANCE CLOCK · EST (UTC-5)",
@@ -77,7 +77,7 @@
       "hero.timerMins": "分",
       "hero.timerSecs": "秒",
       "hero.expiredNotice": "2027 年 1 月 5 日外国 IOR 新规已生效，请立即核查贵司 IOR 合规状态。",
-      "hero.panelBullet1": "自有美国关务团队发运前单证与 HTS 要素预审",
+      "hero.panelBullet1": "自有美国团队 + 持牌报关行协作发运前单证与 HTS 要素预审",
       "hero.panelBullet2": "适配中国直发、东南亚出美及出海设厂三大航向",
       "hero.panelBullet3": "DDP 全链路关税透明核算与尾程门到门可控交付",
 
@@ -111,7 +111,7 @@
       "home.cards.c2Link": "开始自测评估 →",
       "home.cards.c3Tag": "DIRECT CONTACT · 联系顾问",
       "home.cards.c3Title": "预约 10 分钟美线合规风险体检",
-      "home.cards.c3Desc": "直连厦门座机 +86 592 5668928 或发送询盘至 anna@tanruiscm.com / sale@tanruiscm.com。",
+      "home.cards.c3Desc": "直连厦门座机 +86 592 5668928 或发送询盘至 anna@tanruiscm.com / sales@tanruiscm.com。",
       "home.cards.c3Link": "立即预约沟通 →",
       "home.cards.c4Tag": "SAILING SCHEDULES · 船期查询",
       "home.cards.c4Title": "中国沿海 12 港 → 全球港口船期对话查",
@@ -121,7 +121,7 @@
       // 子页 Banner
       "banner.solutionsKicker": "SOLUTIONS & DDP WORKFLOW",
       "banner.solutionsTitle": "美国进口 IOR 合规架构与 DDP 门到门解决方案",
-      "banner.solutionsDesc": "依托自有美国关务团队，服务中国福建及越南、柬埔寨出海制造企业，构建经得起 CBP 核查的美线合规闭环。",
+      "banner.solutionsDesc": "依托自有美国团队 + 持牌报关行协作，服务中国福建及越南、柬埔寨出海制造企业，构建经得起 CBP 核查的美线合规闭环。",
       "banner.toolsKicker": "COMPLIANCE DIAGNOSTIC & FAQ",
       "banner.toolsTitle": "2027 外国 IOR 风险自测与合规原则",
       "banner.toolsDesc": "提前 45–60 天完成主体资格、Customs Bond 与单证预审，将可避免的合规类查验延误降至最低。",
@@ -147,7 +147,7 @@
       "services.s2Item3": "美西/美东主要港口清关与全美仓库稳定预约交付",
       "services.s3Tag": "03 / CBP RISK CONTROL",
       "services.s3Title": "CBP 查验风险防控与发运前预审",
-      "services.s3Desc": "依托自有美国关务团队在装柜发运前完成全套商业单证、HTS 归类及原产地证明交叉预审，系统性降低可避免的合规类查验、扣货与高额滞港滞箱费风险。",
+      "services.s3Desc": "依托自有美国团队 + 持牌报关行协作在装柜发运前完成全套商业单证、HTS 归类及原产地证明交叉预审，系统性降低可避免的合规类查验、扣货与高额滞港滞箱费风险。",
       "services.s3Item1": "商业发票、装箱单、提单与申报要素一致性校验",
       "services.s3Item2": "针对东南亚及中资出海基地的实质性加工证据链复核",
       "services.s3Item3": "遇到 CBP 随机查验或 CF-28/CF-29 问询时美国团队快速响应",
@@ -170,7 +170,7 @@
       "segments.a.p1": "依赖传统 FOB 交付，美国买家因担心 2027 外国 IOR 新规与清关责任而缩减或观望下单。",
       "segments.a.p2": "商业发票、HTS 编码及申报要素与美国端进口要求脱节，易触发 CBP 查验与高额滞港滞箱费。",
       "segments.a.p3": "多批次、多品名混装出运缺乏前置审核，一旦目的港查验延误直接影响大客户交期。",
-      "segments.a.s1": "由自有美国关务团队提前完成 2027 IOR 主体合规切换设计，提供工厂可控的稳健清关通道。",
+      "segments.a.s1": "由自有美国团队 + 持牌报关行协作提前完成 2027 IOR 主体合规切换设计，提供工厂可控的稳健清关通道。",
       "segments.a.s2": "搭建透明核算的 DDP 门到门报价框架，帮助福建工厂直接承接美国大买家完税交付需求。",
       "segments.a.s3": "开船前 72 小时完成全套单证与 HTS 预审，将可避免的申报错误拦截在离港前。",
       "segments.a.d1": "《福建出美 2027 外国 IOR 新规切换对照表》",
@@ -209,7 +209,7 @@
       "corridor.subtitle": "把美国关务预审前置到起运港出货之前，让每一票货柜的流向、单证与责任边界清晰可溯。",
       "corridor.svgOriginFujian": "中国制造带（厦/泉/榕/莆）",
       "corridor.svgOriginSea": "东南亚基地（越南 / 柬埔寨）",
-      "corridor.svgPreAudit": "自有美国关务团队 · 离港前预审",
+      "corridor.svgPreAudit": "自有美国团队 + 持牌报关行协作 · 离港前预审",
       "corridor.svgIorNode": "2027 合规 IOR & Bond 申报",
       "corridor.svgUsPorts": "美西 LA/LB · 美东 NY/Savannah",
       "corridor.svgLastMile": "全美门到门 DDP 交付",
@@ -218,7 +218,7 @@
       "corridor.step1Detail": "结合贵司发美贸易条款（FOB/CIF/DDP）与货权主体，核查 2027 年 1 月 5 日外国 IOR 新规适配性，确定合法合规的 IOR 主体、POA 授权链及 Bond 方案。",
       "corridor.step2Num": "STEP 02",
       "corridor.step2Title": "发运前单证与归类预审",
-      "corridor.step2Detail": "装柜前由自有美国关务团队核查商业发票、装箱单、HTS 税号及原产地支撑材料（针对 B/C 类客群同步核验实质性加工与 BOM 证据链），提前消除低级申报瑕疵。",
+      "corridor.step2Detail": "装柜前由自有美国团队 + 持牌报关行协作核查商业发票、装箱单、HTS 税号及原产地支撑材料（针对 B/C 类客群同步核验实质性加工与 BOM 证据链），提前消除低级申报瑕疵。",
       "corridor.step3Num": "STEP 03",
       "corridor.step3Title": "干线出运与 ISF 10+2 申报",
       "corridor.step3Detail": "衔接稳定船期出运，按美国海关时限要求精准完成 ISF 10+2 申报与舱单数据核对，避免因漏报或错报导致目的港罚款或扣留。",
@@ -270,14 +270,14 @@
       "assess.levelLow": "基础良好 · 建议由美国关务团队交叉复核",
       "assess.summaryHigh": "贵司在 2027 年 1 月 5 日外国 IOR 新规切换或 CBP 单证溯源方面存在明显敞口，一旦政策落地或遭遇查验，可能面临目的港扣货与滞箱费用风险。",
       "assess.summaryMed": "贵司已有初步出海或交付基础，但在 IOR 主体合规衔接、HTS 要素预审或原产地证据链一致性上仍有优化空间，建议在旺季出货前完成结构升级。",
-      "assess.summaryLow": "贵司具备较强的合规意识，建议由坦锐供应链自有美国关务团队做一次 2027 IOR 切换压力测试与 DDP 落地成本比对，建立双保险备份通道。",
+      "assess.summaryLow": "贵司具备较强的合规意识，建议由坦锐供应链自有美国团队 + 持牌报关行协作做一次 2027 IOR 切换压力测试与 DDP 落地成本比对，建立双保险备份通道。",
 
       // Compliance Principles
       "principles.kicker": "COMPLIANCE BOUNDARY",
       "principles.title": "坦锐供应链合规准则与专业底线",
       "principles.subtitle": "长期稳健的美线供应链，必须建立在经得起 CBP 追溯核查的阳光合规框架之上。",
-      "principles.p1Title": "自有美国关务团队直管",
-      "principles.p1Desc": "所有美国进口申报逻辑、HTS 归类复核与 CBP 沟通均由坦锐自有美国关务团队把关，拒绝黑箱转包与口径失真。",
+      "principles.p1Title": "自有美国团队 + 持牌报关行协作管控",
+      "principles.p1Desc": "所有美国进口申报逻辑、HTS 归类复核与 CBP 沟通均由坦锐自有美国团队 + 持牌报关行协作把关，拒绝黑箱转包与口径失真。",
       "principles.p2Title": "严守原产地真实与证据链闭环",
       "principles.p2Desc": "针对东南亚及出海设厂业务，坚持合规海外制造与实质性加工增值标准，确保采购、排产、BOM 与申报数据四流合一。",
       "principles.p3Title": "实事求是的风险管控哲学",
@@ -288,11 +288,11 @@
       "faq.title": "企业决策人高频关切问答",
       "faq.subtitle": "聚焦工厂老板、外贸总监与供应链负责人在实际落地中最常遇到的问题。",
       "faq.q1": "我们已经有合作多年的固定货代了，为什么还需要评估坦锐供应链？",
-      "faq.a1": "我们并非替代您现有的普通海运订舱渠道，而是提供高合规门槛下的核心补充：依托自有美国关务团队，协助您提前完成 2027 年 1 月 5 日外国 IOR 新规架构校验，并建立稳健的 DDP 合规清关备选通道。即便现阶段不立即切换全部货量，用我们的核对清单交叉复核现有链路隐患也非常有价值。",
+      "faq.a1": "我们并非替代您现有的普通海运订舱渠道，而是提供高合规门槛下的核心补充：依托自有美国团队 + 持牌报关行协作，协助您提前完成 2027 年 1 月 5 日外国 IOR 新规架构校验，并建立稳健的 DDP 合规清关备选通道。即便现阶段不立即切换全部货量，用我们的核对清单交叉复核现有链路隐患也非常有价值。",
       "faq.q2": "我们平时主要做 FOB，清关是美国客户自己管，这和我们有关系吗？",
       "faq.a2": "密切相关。随着 2027 年 1 月 5 日外国 IOR 新规临近及 CBP 查验趋严，越来越多美国买家在续签年度订单时，更倾向于选择能提供合规 DDP 门到门交付或配合完整预审单证的供应商。提前备好 DDP 报价与合规框架，能让您在客户询盘时主动赢单，而不是被动承担退单风险。",
       "faq.q3": "你们能保证货物到美国一定不被 CBP 查验吗？",
-      "faq.a3": "坦诚说明：美国海关（CBP）具备法定随机抽查机制，没有任何合规机构能承诺完全免疫查验。我们的核心价值，在于通过自有美国关务团队实施发运前单证预审、规范 IOR 进口主体与 Bond 架构、确保申报要素准确一致，从而系统性消除可避免的合规类查验，并在发生查验时快速响应缩短滞港时间。",
+      "faq.a3": "坦诚说明：美国海关（CBP）具备法定随机抽查机制，没有任何合规机构能承诺完全免疫查验。我们的核心价值，在于通过自有美国团队 + 持牌报关行协作实施发运前单证预审、规范 IOR 进口主体与 Bond 架构、确保申报要素准确一致，从而系统性消除可避免的合规类查验，并在发生查验时快速响应缩短滞港时间。",
       "faq.q4": "在越南或柬埔寨设厂的中资企业，最容易在哪个环节出问题？",
       "faq.a4": "最常见的风险点不在海运本身，而在于“工厂端数据”与“美国端申报”脱节：例如海外工厂的原材料采购凭证、工艺工序记录、BOM 表与出口原产地文件、美国 IOR 清关数据之间存在口径偏差。坦锐专门协助出海制造企业建立“实质性加工增值 + 证据链归档 + 美国关务预审”的闭环。",
       "faq.q5": "距离 2027 年 1 月 5 日外国 IOR 新规切换需要预留多少准备周期？",
@@ -331,7 +331,7 @@
       "contact.submitBtn": "提交并获取自查资料包",
       "contact.privacyNote": "您的企业与联系方式仅用于坦锐供应链（Tanrui SCM）合规方案沟通，严格保密。",
       "contact.successTitle": "已生成您的专属合规预约摘要",
-      "contact.successDesc": "您可以直接点击下方按钮发送邮件至 anna@tanruiscm.com（并抄送 sale@tanruiscm.com），或一键复制摘要、下载 CSV。",
+      "contact.successDesc": "您可以直接点击下方按钮发送邮件至 anna@tanruiscm.com（并抄送 sales@tanruiscm.com），或一键复制摘要、下载 CSV。",
       "contact.btnEmail": "通过邮件直发顾问",
       "contact.btnCopy": "一键复制沟通摘要",
       "contact.btnCopied": "已复制到剪贴板",
@@ -339,20 +339,20 @@
       "contact.btnChecklist": "立即查看《2027 IOR 自查清单》",
 
       // Footer
-      "footer.desc": "坦锐供应链（Tanrui SCM）依托自有美国关务团队，构建“中国 → 东南亚、中国 → 美国、东南亚 → 美国”三大合规航向，提供美国进口 IOR 合规架构与 DDP 门到门清关服务。",
+      "footer.desc": "坦锐供应链（Tanrui SCM）依托自有美国团队 + 持牌报关行协作，构建“中国 → 东南亚、中国 → 美国、东南亚 → 美国”三大合规航向，提供美国进口 IOR 合规架构与 DDP 门到门清关服务。",
       "footer.navTitle": "方案与合规工具",
       "footer.col1": "方案与合规工具",
       "footer.col2": "合规工具",
       "footer.col3": "官方联络",
       "footer.copyright": "© 2026 坦锐供应链（Tanrui SCM）· www.tanruiscm.com · 保留所有权利。",
-      "footer.disclaimer": "合规声明：本网站内容用于跨太平洋供应链及美国进口合规交流，不构成针对个案的正式法律意见；具体申报方案以自有美国关务团队书面复核为准。",
+      "footer.disclaimer": "合规声明：本网站内容用于跨太平洋供应链及美国进口合规交流，不构成针对个案的正式法律意见；具体申报方案以自有美国团队 + 持牌报关行协作书面复核为准。",
 
       // Checklist Page (checklist.html)
       "cl.backHome": "← 返回坦锐官网",
       "cl.printBtn": "打印 / 另存为 PDF",
       "cl.badge": "2027.01.05 合规行动工具 · 可交互勾选",
       "cl.title": "2027 年 1 月 5 日美国外国 IOR 新规与美线 CBP 查验自查清单",
-      "cl.subtitle": "由坦锐供应链（Tanrui SCM）自有美国关务团队整理，适用于福建直发美国（A类）、东南亚本地直发（B类）及中资出海设厂实质性增值（C类）出口企业。",
+      "cl.subtitle": "由坦锐供应链（Tanrui SCM）自有美国团队 + 持牌报关行协作整理，适用于福建直发美国（A类）、东南亚本地直发（B类）及中资出海设厂实质性增值（C类）出口企业。",
       "cl.progressText": "已完成核对项：",
       "cl.resetChecks": "重置勾选",
       "cl.g1Title": "模块一：美国进口商主体（IOR）与 Customs Bond 架构核查",
@@ -375,7 +375,7 @@
       "cl.g4i2": "已建立每票货物独立电子归档目录（保留至少 5 年），以应对潜在的 CBP CF-28 / CF-29 书面问询。",
       "cl.g4i3": "明确发生港口随机查验（VACIS / Tailgate / Intensive Exam）时的美国本土关务对接人与应急响应流程。",
       "cl.ctaTitle": "核对过程中发现待确认项？",
-      "cl.ctaDesc": "联系坦锐供应链（Tanrui SCM）自有美国关务团队，预约 10 分钟一对一线上快速诊断。",
+      "cl.ctaDesc": "联系坦锐供应链（Tanrui SCM）自有美国团队 + 持牌报关行协作，预约 10 分钟一对一线上快速诊断。",
       "cl.ctaBtn": "前往预约体检",
 
       // Schedules Page (schedules.html)
@@ -443,7 +443,7 @@
     },
 
     en: {
-      "meta.title": "Tanrui SCM | In-House U.S. Customs Team · Compliant U.S. IOR & DDP Door-to-Door Clearance",
+      "meta.title": "Tanrui SCM | U.S. Team & Licensed Customs Broker · Compliant U.S. IOR & DDP Door-to-Door Clearance",
       "meta.solutionsTitle": "Compliance Solutions & DDP Corridor | Tanrui SCM",
       "meta.toolsTitle": "2027 IOR Self-Check & Compliance FAQ | Tanrui SCM",
       "meta.schedulesTitle": "China to Global Sailing Schedules | Tanrui SCM",
@@ -494,9 +494,9 @@
       "nav.dd.whatsappDesc": "+852 44266895 · Instant U.S. & SEA inquiry",
 
       // Clean Map Hero
-      "hero.eyebrow": "IN-HOUSE U.S. CUSTOMS TEAM · U.S. IOR & DDP SPECIALIST",
+      "hero.eyebrow": "U.S. team and licensed U.S. customs broker · U.S. IOR & DDP SPECIALIST",
       "hero.title": "Connecting China & Southeast Asia<br>Compliantly to the U.S. Market",
-      "hero.subtitle": "Powered by our in-house U.S. customs team, Tanrui SCM prepares exporters for the January 5, 2027 Foreign IOR rule with compliant U.S. IOR architecture and end-to-end DDP (Delivered Duty Paid) door-to-door clearance.",
+      "hero.subtitle": "Powered by our U.S. team and licensed U.S. customs broker, Tanrui SCM prepares exporters for the January 5, 2027 Foreign IOR rule with compliant U.S. IOR architecture and end-to-end DDP (Delivered Duty Paid) door-to-door clearance.",
       "hero.ctaPrimary": "Explore Lane Solutions",
       "hero.ctaSecondary": "1-Min IOR Self-Check",
       "hero.panelTag": "U.S. CBP COMPLIANCE CLOCK · EST (UTC-5)",
@@ -509,7 +509,7 @@
       "hero.timerMins": "MIN",
       "hero.timerSecs": "SEC",
       "hero.expiredNotice": "The Jan 5, 2027 Foreign IOR rule is now active. Verify your IOR setup immediately.",
-      "hero.panelBullet1": "Pre-shipment document & HTS audit by our in-house U.S. customs team",
+      "hero.panelBullet1": "Pre-shipment document & HTS audit by our U.S. team and licensed U.S. customs broker",
       "hero.panelBullet2": "Tailored for China, Southeast Asia & overseas plant corridors",
       "hero.panelBullet3": "Transparent DDP duty accounting & reliable U.S. door-to-door delivery",
 
@@ -543,7 +543,7 @@
       "home.cards.c2Link": "Start Self-Check →",
       "home.cards.c3Tag": "DIRECT CONTACT",
       "home.cards.c3Title": "Book a 10-Min Compliance Review",
-      "home.cards.c3Desc": "Call +86 592 5668928 / +86 13806063623 or email anna@tanruiscm.com & sale@tanruiscm.com.",
+      "home.cards.c3Desc": "Call +86 592 5668928 / +86 13806063623 or email anna@tanruiscm.com & sales@tanruiscm.com.",
       "home.cards.c3Link": "Contact Advisors →",
       "home.cards.c4Tag": "SAILING SCHEDULES",
       "home.cards.c4Title": "China Coastal → Global Sailing Schedules",
@@ -579,7 +579,7 @@
       "services.s2Item3": "Reliable West & East Coast port clearance and scheduled warehouse delivery",
       "services.s3Tag": "03 / CBP RISK CONTROL",
       "services.s3Title": "Proactive CBP Exam Risk Control",
-      "services.s3Desc": "Our in-house U.S. customs team audits commercial documents, HTSUS classifications, and origin records prior to sailing to systematically reduce preventable holds and demurrage.",
+      "services.s3Desc": "Our U.S. team and licensed U.S. customs broker audits commercial documents, HTSUS classifications, and origin records prior to sailing to systematically reduce preventable holds and demurrage.",
       "services.s3Item1": "Pre-departure consistency check across CI, PL, B/L, and entry data",
       "services.s3Item2": "Substantial transformation evidence review for Southeast Asia shipments",
       "services.s3Item3": "Rapid U.S.-side response to CBP exams and CF-28/CF-29 notices",
@@ -602,7 +602,7 @@
       "segments.a.p1": "Reliance on FOB terms leaves U.S. buyers exposed to 2027 Foreign IOR changes, slowing order commitments.",
       "segments.a.p2": "Disconnects between factory commercial invoices, HTS codes, and U.S. entry standards trigger avoidable CBP holds and demurrage.",
       "segments.a.p3": "Mixed-SKU containers lack pre-shipment customs verification, risking missed delivery windows for U.S. retailers.",
-      "segments.a.s1": "In-house U.S. customs team structures a 2027-ready U.S. IOR framework to keep shipments moving seamlessly.",
+      "segments.a.s1": "U.S. team and licensed U.S. customs broker structures a 2027-ready U.S. IOR framework to keep shipments moving seamlessly.",
       "segments.a.s2": "Transparent DDP landed-cost modeling enables Fujian suppliers to quote delivered, duty-paid terms with confidence.",
       "segments.a.s3": "72-hour pre-sailing document and HTS audit catches discrepancies before cargo leaves port.",
       "segments.a.d1": "Fujian-to-U.S. 2027 Foreign IOR Transition Checklist",
@@ -615,7 +615,7 @@
       "segments.b.p1": "Heightened U.S. CBP scrutiny on origin claims and supply chain documentation for Vietnam and Cambodia shipments.",
       "segments.b.p2": "Local plant teams excel at production but lack dedicated U.S. customs specialists ahead of the Jan 5, 2027 Foreign IOR rule.",
       "segments.b.p3": "Inconsistent production or export paperwork causes delays when CBP requests supporting evidence.",
-      "segments.b.s1": "Direct support from our in-house U.S. customs team to establish compliant 2027 U.S. IOR entry structures.",
+      "segments.b.s1": "Direct support from our U.S. team and licensed U.S. customs broker to establish compliant 2027 U.S. IOR entry structures.",
       "segments.b.s2": "Pre-shipment verification aligning Certificates of Origin, plant production logs, material invoices, and packing lists.",
       "segments.b.s3": "Managed DDP door-to-door logistics from Vietnam and Cambodia to U.S. West and East Coast destinations.",
       "segments.b.d1": "Southeast Asia-to-U.S. 2027 IOR & CBP Audit Readiness Brief",
@@ -650,7 +650,7 @@
       "corridor.step1Detail": "Review your Incoterms (FOB/CIF/DDP) and entity structure against the Jan 5, 2027 Foreign IOR rule, establishing a compliant Importer of Record, POA chain, and Customs Bond.",
       "corridor.step2Num": "STEP 02",
       "corridor.step2Title": "Pre-Shipment Document & HTS Audit",
-      "corridor.step2Detail": "Our in-house U.S. customs team verifies commercial invoices, packing lists, HTSUS codes, and origin/substantial transformation records prior to container loading.",
+      "corridor.step2Detail": "Our U.S. team and licensed U.S. customs broker verifies commercial invoices, packing lists, HTSUS codes, and origin/substantial transformation records prior to container loading.",
       "corridor.step3Num": "STEP 03",
       "corridor.step3Title": "Ocean Transit & ISF 10+2 Filing",
       "corridor.step3Detail": "Coordinate dependable ocean sailings and accurate, on-time ISF 10+2 and manifest submissions to prevent preventable pre-arrival penalties or holds.",
@@ -702,14 +702,14 @@
       "assess.levelLow": "Strong Foundation · Cross-Check With U.S. Customs Team",
       "assess.summaryHigh": "Your current lane shows notable exposure ahead of the Jan 5, 2027 Foreign IOR transition and CBP documentation audits. Early restructuring can prevent costly port holds.",
       "assess.summaryMed": "You have core export operations in place, but tightening your IOR entity continuity, HTS pre-audit, and origin evidence chain before peak season will protect margins.",
-      "assess.summaryLow": "Your compliance posture is solid. A rapid pressure-test by Tanrui SCM's in-house U.S. customs team can validate 2027 IOR readiness and benchmark DDP landed costs.",
+      "assess.summaryLow": "Your compliance posture is solid. A rapid pressure-test by Tanrui SCM's U.S. team and licensed U.S. customs broker can validate 2027 IOR readiness and benchmark DDP landed costs.",
 
       // Compliance Principles
       "principles.kicker": "COMPLIANCE BOUNDARY",
       "principles.title": "Our Non-Negotiable Compliance Principles",
       "principles.subtitle": "Resilient U.S. market access depends on transparent, auditable customs governance that withstands CBP review.",
       "principles.p1Title": "In-House U.S. Customs Ownership",
-      "principles.p1Desc": "Entry logic, HTS verification, and CBP communication are overseen directly by Tanrui SCM's in-house U.S. customs team—never opaque sub-contracting.",
+      "principles.p1Desc": "Entry logic, HTS verification, and CBP communication are overseen directly by Tanrui SCM's U.S. team and licensed U.S. customs broker—never opaque sub-contracting.",
       "principles.p2Title": "Authentic Origin & Evidence Integrity",
       "principles.p2Desc": "For Southeast Asia and overseas manufacturing lanes, we align procurement, BOM, production logs, and U.S. customs filings under strict substantial transformation standards.",
       "principles.p3Title": "Realistic Risk Control Philosophy",
@@ -720,7 +720,7 @@
       "faq.title": "Executive & Supply Chain FAQ",
       "faq.subtitle": "Direct answers to the operational questions export owners and logistics leaders ask most.",
       "faq.q1": "We already work with a regular freight forwarder. Why evaluate Tanrui SCM?",
-      "faq.a1": "We don't compete on generic ocean freight space—our focus is high-barrier U.S. customs compliance through our in-house U.S. customs team. Having Tanrui SCM audit your 2027 Foreign IOR readiness and establish a vetted DDP backup lane strengthens your supply chain resilience.",
+      "faq.a1": "We don't compete on generic ocean freight space—our focus is high-barrier U.S. customs compliance through our U.S. team and licensed U.S. customs broker. Having Tanrui SCM audit your 2027 Foreign IOR readiness and establish a vetted DDP backup lane strengthens your supply chain resilience.",
       "faq.q2": "We currently sell on FOB terms and let U.S. buyers handle clearance. Why does this matter?",
       "faq.a2": "Ahead of the Jan 5, 2027 Foreign IOR rule and tighter CBP reviews, many U.S. importers increasingly favor suppliers capable of compliant DDP door-to-door fulfillment or pre-audited entry packets. Preparing a DDP option helps you defend and win key buyer contracts.",
       "faq.q3": "Can you guarantee zero CBP inspections on our containers?",
@@ -763,7 +763,7 @@
       "contact.submitBtn": "Submit & Unlock Compliance Brief",
       "contact.privacyNote": "Your details are used strictly for Tanrui SCM compliance consultation and kept confidential.",
       "contact.successTitle": "Your Compliance Brief Summary Is Ready",
-      "contact.successDesc": "Send it directly to anna@tanruiscm.com (CC sale@tanruiscm.com), copy the summary, or export a structured CSV record.",
+      "contact.successDesc": "Send it directly to anna@tanruiscm.com (CC sales@tanruiscm.com), copy the summary, or export a structured CSV record.",
       "contact.btnEmail": "Send via Email Client",
       "contact.btnCopy": "Copy Summary",
       "contact.btnCopied": "Copied to Clipboard",
@@ -771,20 +771,20 @@
       "contact.btnChecklist": "Open 2027 IOR Checklist",
 
       // Footer
-      "footer.desc": "Tanrui SCM connects China → Southeast Asia, China → U.S., and Southeast Asia → U.S. through our in-house U.S. customs team—delivering compliant U.S. IOR architecture and DDP door-to-door clearance.",
+      "footer.desc": "Tanrui SCM connects China → Southeast Asia, China → U.S., and Southeast Asia → U.S. through our U.S. team and licensed U.S. customs broker—delivering compliant U.S. IOR architecture and DDP door-to-door clearance.",
       "footer.navTitle": "Solutions & Compliance Tools",
       "footer.col1": "Solutions & Tools",
       "footer.col2": "Resources",
       "footer.col3": "Contact",
       "footer.copyright": "© 2026 Tanrui SCM · www.tanruiscm.com · All rights reserved.",
-      "footer.disclaimer": "Compliance Notice: Content on this site is provided for U.S. supply chain and customs compliance planning and does not constitute formal legal counsel; entry structures are subject to written review by our in-house U.S. customs team.",
+      "footer.disclaimer": "Compliance Notice: Content on this site is provided for U.S. supply chain and customs compliance planning and does not constitute formal legal counsel; entry structures are subject to written review by our U.S. team and licensed U.S. customs broker.",
 
       // Checklist Page (checklist.html)
       "cl.backHome": "← Back to Tanrui SCM",
       "cl.printBtn": "Print / Save as PDF",
       "cl.badge": "JAN 5, 2027 ACTION TOOL · INTERACTIVE",
       "cl.title": "Jan 5, 2027 Foreign IOR Rule & U.S. CBP Readiness Checklist",
-      "cl.subtitle": "Prepared by Tanrui SCM's in-house U.S. customs team for Fujian exporters (Lane A), Southeast Asia factories (Lane B), and overseas manufacturing plants (Lane C).",
+      "cl.subtitle": "Prepared by Tanrui SCM's U.S. team and licensed U.S. customs broker for Fujian exporters (Lane A), Southeast Asia factories (Lane B), and overseas manufacturing plants (Lane C).",
       "cl.progressText": "Items Verified:",
       "cl.resetChecks": "Reset Checks",
       "cl.g1Title": "Section 1: U.S. Importer of Record (IOR) & Customs Bond Audit",
@@ -801,13 +801,13 @@
       "cl.g3i1": "Overseas plant retains full raw material purchase invoices, receiving logs, material issuance, and cross-border freight records.",
       "cl.g3i2": "Itemized Bills of Materials (BOM) and step-by-step manufacturing process flows document substantial transformation.",
       "cl.g3i3": "Production schedules, machinery logs, and labor records reconcile logically with exported container volumes.",
-      "cl.g3i4": "Origin certificates and supporting manufacturer affidavits are cross-checked by our in-house U.S. customs team prior to sailing.",
+      "cl.g3i4": "Origin certificates and supporting manufacturer affidavits are cross-checked by our U.S. team and licensed U.S. customs broker prior to sailing.",
       "cl.g4Title": "Section 4: DDP Door-to-Door Execution & CBP Exam Contingency",
       "cl.g4i1": "Calculated end-to-end DDP landed cost (ocean + customs + duty + port fees + U.S. drayage) to support delivered buyer quotes.",
       "cl.g4i2": "Established a 5-year digital shipment archive per entry to respond swiftly to CBP CF-28 or CF-29 notices.",
       "cl.g4i3": "Assigned clear U.S.-side customs contacts and escalation steps in case of VACIS, Tailgate, or Intensive CBP exams.",
       "cl.ctaTitle": "Spotted a Gap During Your Self-Check?",
-      "cl.ctaDesc": "Connect with Tanrui SCM's in-house U.S. customs team for a focused 10-minute compliance diagnostic.",
+      "cl.ctaDesc": "Connect with Tanrui SCM's U.S. team and licensed U.S. customs broker for a focused 10-minute compliance diagnostic.",
       "cl.ctaBtn": "Book a Compliance Review",
 
       // Schedules Page (schedules.html)
