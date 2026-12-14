@@ -326,7 +326,22 @@
     }
     if (schedRes.ok) {
       const sJson = await schedRes.json();
-      state.staticSchedules = sJson.schedules || [];
+      const carriers = sJson.carriers || {};
+      state.staticSchedules = (sJson.schedules || []).map((r) => {
+        const c = carriers[r.carrier_code] || {};
+        return Object.assign(
+          {
+            carrier_zh: c.zh || r.carrier_code,
+            carrier_en: c.en || r.carrier_code,
+            alliance: c.alliance || "Independent",
+            source_id: "local_excel",
+            source_label_zh: "周班参考船期 (Excel)",
+            source_label_en: "Weekly Schedule (Excel)",
+            is_live_api: false
+          },
+          r
+        );
+      });
     }
   }
 

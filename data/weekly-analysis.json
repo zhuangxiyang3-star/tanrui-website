@@ -1,6 +1,6 @@
 {
   "report_date": "2026-12-14",
-  "generated_at": "2026-12-14T12:58:34",
+  "generated_at": "2026-12-14T14:09:08",
   "schedule_cron": "CRON_TZ=Asia/Shanghai 0 1 * * 1",
   "schedule_label_zh": "每周一 01:00 (北京时间 Asia/Shanghai)",
   "schedule_label_en": "Every Monday 01:00 (Asia/Shanghai)",
@@ -16,13 +16,13 @@
   "highlights_zh": [
     "华东/全国核心美西快线：上海 → 洛杉矶覆盖 10 家船东（最快 11 天 美森快船 (Matson) CLX）；厦门 → 洛杉矶覆盖 13 家船东（最快 13 天）。",
     "全沿海网络覆盖 22 大口岸（大连/天津/青岛/连云港/上海/宁波/福州/厦门/深圳/广州/钦州/香港）、547 条国际航线、1706 个未来两周班次（直航 578 / 中转 1128）。",
-    "较上周变化：新增航线服务 708 条、移除 0 条、航程天数变动 0 项。",
+    "较上周变化：新增航线服务 0 条、移除 0 条、航程天数变动 0 项。",
     "提示：当前使用本地船期总表运行；在 .env 填入商业船期 API 密钥或网易企业邮箱 IMAP 后，每周一 01:00 将自动增量抓取外部一手船期。"
   ],
   "highlights_en": [
     "China Coastal -> USWC express: Shanghai -> Los Angeles covers 10 carriers (fastest 11d via Matson Navigation); Xiamen -> Los Angeles covers 13 carriers (fastest 13d).",
     "Nationwide network covers 22 coastal hubs, 547 China-to-Global corridors, and 1706 two-week sailings (578 direct / 1128 transshipment).",
-    "Week-over-week delta: +708 added, -0 removed, 0 transit-time adjustments.",
+    "Week-over-week delta: +0 added, -0 removed, 0 transit-time adjustments.",
     "Note: Running on local master timetable; add a commercial schedule API key or IMAP credentials in .env for automated external Monday 01:00 pulls."
   ],
   "top_corridors": [
@@ -281,19 +281,8 @@
   ],
   "week_over_week": {
     "baseline_initialized": false,
-    "added_services": 708,
-    "added_examples": [
-      "CNDLC->USATL|COSU|IPI-MW",
-      "CNDLC->USBAL|MSCU|USEC",
-      "CNDLC->USCHI|COSU|IPI-MW",
-      "CNDLC->USCHS|COSU|AWE2",
-      "CNDLC->USCMH|COSU|IPI-MW",
-      "CNDLC->USDFW|COSU|IPI-MW",
-      "CNDLC->USDTT|COSU|IPI-MW",
-      "CNDLC->USHOU|COSU|GME",
-      "CNDLC->USIND|COSU|IPI-MW",
-      "CNDLC->USJAX|OOLU|EC3"
-    ],
+    "added_services": 0,
+    "added_examples": [],
     "removed_services": 0,
     "removed_examples": [],
     "transit_changes": []
