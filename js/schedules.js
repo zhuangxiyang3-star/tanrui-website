@@ -147,12 +147,80 @@
       ]
     },
     {
-      id: "sea",
-      zh: "东南亚",
-      en: "Southeast Asia",
+      id: "sea_vn",
+      zh: "东南亚 · 越南 (5 港)",
+      en: "Southeast Asia · Vietnam (5 Ports)",
       ports: [
-        { code: "SGSIN", zh: "新加坡", en: "Singapore" },
-        { code: "VNSGN", zh: "胡志明", en: "Ho Chi Minh" }
+        { code: "VNHPH", zh: "海防港 (Haiphong)", en: "Haiphong" },
+        { code: "VNSGN", zh: "胡志明港 (Cat Lai)", en: "Ho Chi Minh / Cat Lai" },
+        { code: "VNCMT", zh: "盖梅港 (Cai Mep / Vung Tau)", en: "Cai Mep / Vung Tau" },
+        { code: "VNDAD", zh: "岘港 (Da Nang)", en: "Da Nang" },
+        { code: "VNUIH", zh: "归仁港 (Qui Nhon)", en: "Qui Nhon" }
+      ]
+    },
+    {
+      id: "sea_th",
+      zh: "东南亚 · 泰国 (3 港)",
+      en: "Southeast Asia · Thailand (3 Ports)",
+      ports: [
+        { code: "THLCH", zh: "林查班港 (Laem Chabang)", en: "Laem Chabang" },
+        { code: "THBKK", zh: "曼谷港 (Bangkok)", en: "Bangkok" },
+        { code: "THSGZ", zh: "宋卡港 (Songkhla)", en: "Songkhla" }
+      ]
+    },
+    {
+      id: "sea_my",
+      zh: "东南亚 · 马来西亚 (5 港)",
+      en: "Southeast Asia · Malaysia (5 Ports)",
+      ports: [
+        { code: "MYPKG", zh: "巴生港 (Port Klang)", en: "Port Klang" },
+        { code: "MYTPP", zh: "丹戎帕拉帕斯港 (Tanjung Pelepas)", en: "Tanjung Pelepas" },
+        { code: "MYPEN", zh: "槟城港 (Penang)", en: "Penang" },
+        { code: "MYPGU", zh: "柔佛港 (Johor / Pasir Gudang)", en: "Johor / Pasir Gudang" },
+        { code: "MYBTU", zh: "民都鲁港 (Bintulu)", en: "Bintulu" }
+      ]
+    },
+    {
+      id: "sea_sg",
+      zh: "东南亚 · 新加坡 (1 港)",
+      en: "Southeast Asia · Singapore (1 Port)",
+      ports: [
+        { code: "SGSIN", zh: "新加坡港 (Singapore)", en: "Singapore" }
+      ]
+    },
+    {
+      id: "sea_id",
+      zh: "东南亚 · 印度尼西亚 (5 港)",
+      en: "Southeast Asia · Indonesia (5 Ports)",
+      ports: [
+        { code: "IDJKT", zh: "雅加达港 (Tanjung Priok)", en: "Jakarta / Tanjung Priok" },
+        { code: "IDSUB", zh: "泗水港 (Surabaya / Tanjung Perak)", en: "Surabaya / Tanjung Perak" },
+        { code: "IDSRG", zh: "三宝垄港 (Semarang)", en: "Semarang" },
+        { code: "IDBLW", zh: "勿拉湾港 (Belawan)", en: "Belawan" },
+        { code: "IDMAK", zh: "望加锡港 (Makassar)", en: "Makassar" }
+      ]
+    },
+    {
+      id: "sea_ph",
+      zh: "东南亚 · 菲律宾 (5 港)",
+      en: "Southeast Asia · Philippines (5 Ports)",
+      ports: [
+        { code: "PHMNL", zh: "马尼拉港 (Manila)", en: "Manila" },
+        { code: "PHCEB", zh: "宿务港 (Cebu)", en: "Cebu" },
+        { code: "PHBTG", zh: "八打雁港 (Batangas)", en: "Batangas" },
+        { code: "PHSFS", zh: "苏比克湾港 (Subic Bay)", en: "Subic Bay" },
+        { code: "PHDVO", zh: "达沃港 (Davao)", en: "Davao" }
+      ]
+    },
+    {
+      id: "sea_kh_mm",
+      zh: "东南亚 · 柬埔寨 / 缅甸 (4 港)",
+      en: "Southeast Asia · Cambodia & Myanmar (4 Ports)",
+      ports: [
+        { code: "KHKOS", zh: "西哈努克港 (Sihanoukville)", en: "Sihanoukville" },
+        { code: "KHPNH", zh: "金边港 (Phnom Penh)", en: "Phnom Penh" },
+        { code: "MMRGN", zh: "仰光港 (Yangon)", en: "Yangon" },
+        { code: "MMTLW", zh: "迪洛瓦港 (Thilawa)", en: "Thilawa" }
       ]
     },
     {
