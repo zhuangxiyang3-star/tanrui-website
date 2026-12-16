@@ -19,6 +19,7 @@
   let currentStep = 1;
   let lastAssessmentResult = null;
   let lastLeadRecord = null;
+  let carrierAdvisoriesData = null;
 
   function detectInitialLang() {
     const params = new URLSearchParams(window.location.search);
@@ -83,6 +84,9 @@
     }
     if (lastLeadRecord) {
       renderLeadSummary(lastLeadRecord);
+    }
+    if (carrierAdvisoriesData) {
+      renderCarrierAdvisories(carrierAdvisoriesData);
     }
     window.dispatchEvent(new CustomEvent("tanrui:langchange", { detail: { lang: currentLang } }));
   }
@@ -895,6 +899,135 @@
     }
   }
 
+  function escapeHtml(str) {
+    return String(str == null ? "" : str)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+  }
+
+  function renderCarrierAdvisories(data) {
+    const section = document.getElementById("carrier-advisories-section");
+    if (!section || !data) return;
+
+    const updatedEl = document.getElementById("advisories-updated-at");
+    const stripEl = document.getElementById("corridor-advisories-strip");
+    const gridEl = document.getElementById("blank-sailings-grid");
+    const normalEl = document.getElementById("normal-carriers-bar");
+
+    const isEn = currentLang === "en";
+    if (updatedEl) {
+      const ts = (data.checked_at || data.synced_at || "").replace("T", " ").slice(0, 16);
+      updatedEl.textContent = isEn ? `Last Verified: ${ts || "--"}` : `最近官网核查: ${ts || "--"}`;
+    }
+
+    const corridors = Array.isArray(data.global_corridor_advisories) ? data.global_corridor_advisories : [];
+    if (stripEl) {
+      stripEl.innerHTML = corridors
+        .slice(0, 3)
+        .map((item) => {
+          const sev = String(item.severity || "MEDIUM").toLowerCase();
+          const sevClass = sev === "high" ? "severity-high" : "severity-medium";
+          const title = isEn ? item.title_en || item.title_zh || "" : item.title_zh || item.title_en || "";
+          const detail = isEn
+            ? item.detail_en || item.impacted_corridors || item.detail_zh || ""
+            : item.detail_zh || item.detail_en || "";
+          return `
+            <article class="corridor-alert-card ${sevClass}">
+              <div class="corridor-alert-top">
+                <span class="corridor-alert-badge">${escapeHtml(item.severity || "INFO")}</span>
+                <span class="corridor-alert-date">${escapeHtml(item.effective_date || "")}</span>
+              </div>
+              <h3 class="corridor-alert-title">${escapeHtml(title)}</h3>
+              <p class="corridor-alert-detail">${escapeHtml(detail)}</p>
+            </article>
+          `;
+        })
+        .join("");
+    }
+
+    const updates = Array.isArray(data.carrier_updates) ? data.carrier_updates : [];
+    const alertCarriers = [];
+    const normalCarriers = [];
+
+    updates.forEach((cu) => {
+      const blanks = Array.isArray(cu.blank_sailings) ? cu.blank_sailings : [];
+      const st = String(cu.status || "").toUpperCase();
+      if (blanks.length > 0 || st.includes("BLANK") || st.includes("SUSPENSION") || st.includes("ALERT") || st.includes("CAPACITY_CONTROL")) {
+        alertCarriers.push(cu);
+      } else {
+        normalCarriers.push(cu);
+      }
+    });
+
+    alertCarriers.sort((a, b) => (b.blank_sailings ? b.blank_sailings.length : 0) - (a.blank_sailings ? a.blank_sailings.length : 0));
+
+    if (gridEl) {
+      gridEl.innerHTML = alertCarriers
+        .map((cu) => {
+          const blanks = Array.isArray(cu.blank_sailings) ? cu.blank_sailings : [];
+          const hasBlank = blanks.length > 0;
+          const badgeText = hasBlank
+            ? isEn
+              ? `BLANK SAILING (${blanks.length})`
+              : `停航公告 (${blanks.length})`
+            : isEn
+            ? "CAPACITY / FEEDER WATCH"
+            : "运力 / 支线提示";
+          const summary = isEn ? cu.summary_en || cu.impacted_corridors || cu.summary_zh || "" : cu.summary_zh || cu.summary_en || "";
+          const blankHtml = blanks
+            .map((b) => {
+              const parts = [b.service, b.vessel, b.voyage, b.week].filter(Boolean).join(" · ");
+              return `<span class="blank-sailing-item">${escapeHtml(parts)}</span>`;
+            })
+            .join("");
+
+          return `
+            <article class="advisory-card ${hasBlank ? "has-blank" : ""}">
+              <div class="advisory-card-head">
+                <span class="advisory-carrier-name">${escapeHtml(cu.carrier || cu.carrier_code || "")}</span>
+                <span class="advisory-status-pill ${hasBlank ? "is-blank" : ""}">${escapeHtml(badgeText)}</span>
+              </div>
+              <p class="advisory-summary">${escapeHtml(summary)}</p>
+              ${blankHtml ? `<div class="blank-sailing-list">${blankHtml}</div>` : ""}
+            </article>
+          `;
+        })
+        .join("");
+    }
+
+    if (normalEl) {
+      if (normalCarriers.length > 0) {
+        const names = normalCarriers.map((c) => escapeHtml(c.carrier || c.carrier_code || "")).join(" · ");
+        normalEl.innerHTML = isEn
+          ? `<strong>Normal Operations / Regular Monitoring:</strong> ${names}`
+          : `<strong>其余核查正常 / 常规监控船司：</strong>${names}`;
+        normalEl.style.display = "";
+      } else {
+        normalEl.style.display = "none";
+      }
+    }
+  }
+
+  function initCarrierAdvisories() {
+    const section = document.getElementById("carrier-advisories-section");
+    if (!section) return;
+    fetch("data/carrier-advisories.json", { cache: "no-store" })
+      .then((resp) => {
+        if (!resp.ok) throw new Error("Failed to load carrier advisories");
+        return resp.json();
+      })
+      .then((data) => {
+        carrierAdvisoriesData = data;
+        renderCarrierAdvisories(data);
+      })
+      .catch(() => {
+        section.style.display = "none";
+      });
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     initNavigationAndLang();
     initBackHomeButton();
@@ -906,6 +1039,7 @@
     initFaq();
     initLeadForm();
     initChecklistPage();
+    initCarrierAdvisories();
     applyTranslations();
   });
 })();

@@ -478,6 +478,29 @@
         </div>
       </div>
     </section>
+
+    <!-- 每2日船司官网停航与航线预警动态 -->
+    <section id="carrier-advisories-section" class="section section-compact advisories-section" aria-label="Carrier Blank Sailings and Advisories">
+      <div class="container">
+        <div class="advisories-header">
+          <div>
+            <div class="advisories-eyebrow">
+              <span class="hud-live-dot" aria-hidden="true"></span>
+              <span data-i18n="home.advisories.eyebrow">CARRIER WATCH · 每 2 日官网核查更新</span>
+            </div>
+            <h2 class="advisories-title" data-i18n="home.advisories.title">船司停航与航线预警公告</h2>
+          </div>
+          <div class="advisories-meta">
+            <span id="advisories-updated-at" class="advisories-updated">--</span>
+            <a href="schedules.html" class="advisories-all-link" data-i18n="home.advisories.viewAll">查询实时船期 →</a>
+          </div>
+        </div>
+
+        <div id="corridor-advisories-strip" class="corridor-advisories-strip" aria-live="polite"></div>
+        <div id="blank-sailings-grid" class="blank-sailings-grid" aria-live="polite"></div>
+        <div id="normal-carriers-bar" class="normal-carriers-bar"></div>
+      </div>
+    </section>
   </main>
 
   <!-- 紧凑三栏页脚 -->

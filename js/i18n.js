@@ -117,6 +117,9 @@
       "home.cards.c4Title": "中国沿海 12 港 → 全球港口船期对话查",
       "home.cards.c4Desc": "支持在对话窗口直接点选中国沿海起运港、全球目的港与开船船期窗口，一键直连 DDP 询价。",
       "home.cards.c4Link": "进入船期查询 →",
+      "home.advisories.eyebrow": "CARRIER WATCH · 每 2 日官网核查更新",
+      "home.advisories.title": "船司停航与航线预警公告",
+      "home.advisories.viewAll": "查询实时船期 →",
 
       // 子页 Banner
       "banner.solutionsKicker": "SOLUTIONS & DDP WORKFLOW",
@@ -551,6 +554,9 @@
       "home.cards.c4Title": "China Coastal → Global Sailing Schedules",
       "home.cards.c4Desc": "Interactive chat selector to pick China coastal origin ports, global destinations, ETD windows & carriers.",
       "home.cards.c4Link": "Open Schedule Assistant →",
+      "home.advisories.eyebrow": "CARRIER WATCH · VERIFIED EVERY 2 DAYS",
+      "home.advisories.title": "Carrier Blank Sailings & Service Advisories",
+      "home.advisories.viewAll": "View Full Schedules →",
 
       // Subpage Banners
       "banner.solutionsKicker": "SOLUTIONS & DDP WORKFLOW",
