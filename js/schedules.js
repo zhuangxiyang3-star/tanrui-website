@@ -137,13 +137,16 @@
     },
     {
       id: "europe",
-      zh: "欧洲基本港",
-      en: "Europe Base Ports",
+      zh: "欧洲基本港 (7 港)",
+      en: "Europe Base Ports (7 Ports)",
       ports: [
         { code: "NLRTM", zh: "鹿特丹", en: "Rotterdam" },
         { code: "DEHAM", zh: "汉堡", en: "Hamburg" },
-        { code: "GBFXT", zh: "菲利克斯托", en: "Felixstowe" },
-        { code: "BEANR", zh: "安特卫普", en: "Antwerp" }
+        { code: "BEANR", zh: "安特卫普-布鲁日", en: "Antwerp-Bruges" },
+        { code: "GBFXT", zh: "费利克斯托", en: "Felixstowe" },
+        { code: "FRLEH", zh: "勒阿弗尔", en: "Le Havre" },
+        { code: "GBSOU", zh: "南安普顿", en: "Southampton" },
+        { code: "DEBRV", zh: "不来梅哈芬", en: "Bremerhaven" }
       ]
     },
     {
